@@ -1,0 +1,7 @@
+
+Scipy India
+-----------
+
+Please write your name 
+
+* Emmanuelle Gouillart
