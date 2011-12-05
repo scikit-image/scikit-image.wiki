@@ -1,7 +1,29 @@
-
 Scipy India
 -----------
 
 Please write your name 
 
-* Emmanuelle Gouillart
+* Emmanuelle Gouillartfeature: hog
+
+
+
+List of functions needing examples in docstrings / examples for the gallery
+----------------------------------------------------------------------------
+
+**filter**: median_filter, canny, sobel, prewitt, wiener
+
+**graph**: shortest_path, MCP
+
+**morphology**:
+
+* structuring elements in selem.py don't have examples in docstrings.
+
+* In grey.py, Tony added recently examples in all the
+docstrings -- it'd be great to have also a few examples for the gallery
+
+*  label doesn't have examples
+
+**transform**: probabilistic_hough, integral_image, integrate
+radon and iradon do not have examples in docstrings (but they do have a nice
+example in the gallery) 
+
