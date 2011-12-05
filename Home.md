@@ -1,1 +1,1 @@
-Welcome to the scikits-image wiki!
+Welcome to the scikits-image wiki! 
