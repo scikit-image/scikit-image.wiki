@@ -65,7 +65,7 @@ https://github.com/stefanv/scikits-image/pull/1
 
 The latest Debian package files are kept here:
 
-https://github.com/stefanv/scikits-image/tree/debian
+https://github.com/scikits-image/scikits-image/tree/debian
 
 I'd be really happy if someone could help with this, so that we can
 get 0.4 included in Debian (and hopefully in time for the next Ubuntu
