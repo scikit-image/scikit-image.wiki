@@ -1,3 +1,4 @@
+
 Scipy India
 ============
 
@@ -8,6 +9,12 @@ Please write your name if you wish to participate, and what you would like to wo
 
 General instructions for participants
 ======================================
+
+* Create a github account if you don't have one
+
+* Fork https://github.com/scikits-image/scikits-image to your github
+
+* Clone your github branch
 
 Topics
 =======
