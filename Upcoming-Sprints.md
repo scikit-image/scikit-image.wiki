@@ -1,10 +1,10 @@
-
 Scipy India
 ============
 
 Please write your name if you wish to participate, and what you would like to work on
 
 * Emmanuelle Gouillart: coordination, and docstring of canny filter
+* Kadambari Devarajan: manipulate lateral and dorsal profile photographs, create an example for the gallery
 
 
 General instructions for participants
