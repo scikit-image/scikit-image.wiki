@@ -1,4 +1,5 @@
-# Implement Algorithms
+
+## Implement Algorithms
 
 * Graph cut segmentation
 * [Image colorization](http://www.cs.huji.ac.il/~yweiss/Colorization/).
@@ -14,21 +15,21 @@
 * [Blurring kernel estimation](http://bit.ly/Nril3u>)
 
 
-# Drawing (directly on an ndarray)
+## Drawing (directly on an ndarray)
 
 * Wu's algorithm for circles
 * Text rendering
 * Add anti-aliasing
 
 
-# Infrastructure
+## Infrastructure
 
 * Add @greyimage decorator to check if input is a greyscale image
 * ~~Implement a new backend system so that we may start including
   PyOpenCL-based algorithms~~
 
 
-# Adapt existing code for use
+## Adapt existing code for use
 
 These snippets and packages have already been written.  Some need to be
 modified to work as part of the scikit, others may be lacking in documentation
@@ -41,7 +42,7 @@ or tests.
    * 2D image warping via thin-plate splines [ask Zach Pincus]
 
 
-# Merge code provided by [CellProfiler](http://www.cellprofiler.org) team
+## Merge code provided by [CellProfiler](http://www.cellprofiler.org) team
 
 * Roberts filter - convolution with diagonal and anti-diagonal
   kernels to detect edges
@@ -80,14 +81,14 @@ Thanks to Lee Kamentsky, Thouis Jones and Anne Carpenter and their colleagues
 who contributed.
 
 
-# Rework linear filters
+## Rework linear filters
 
 * Fast, SSE2 convolution (high priority) (see prototype in pull requests)
 * Should take kernel or function for parameter (currently only takes function)
 * Kernel shape should be specifiable (currently defaults to image shape)
 
 
-# io
+## io
 
 * Update `qt_plugin.py` and other plugins to view collections.
 * Rewrite GTK backend using GObject Introspection for Py3K compatibility.
@@ -96,11 +97,11 @@ who contributed.
 * Better video loading (move to plugin framework, add backends)
 
 
-# viewer
+## viewer
 
 * Using the visualization tools, add an FFT-domain image editor
 
-# docs
+## docs
 
 * Add examples to the gallery
 * Write topics for the [user guide](http://skimage.org/docs/dev/user_guide.html).
