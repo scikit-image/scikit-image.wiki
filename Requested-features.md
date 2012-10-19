@@ -1,4 +1,3 @@
-
 ## Implement Algorithms
 
 * Graph cut segmentation
@@ -35,10 +34,6 @@ These snippets and packages have already been written.  Some need to be
 modified to work as part of the scikit, others may be lacking in documentation
 or tests.
 
-   * ~~Connected components~~
-   * Nadav's bilateral filtering (first compare against CellProfiler's code,
-     based on http://groups.csail.mit.edu/graphics/bilagrid/bilagrid_web.pdf)
-     Also see https://github.com/stefanv/scikits-image/tree/bilateral
    * 2D image warping via thin-plate splines [ask Zach Pincus]
 
 
