@@ -21,13 +21,6 @@
 * Add anti-aliasing
 
 
-## Infrastructure
-
-* Add @greyimage decorator to check if input is a greyscale image
-* ~~Implement a new backend system so that we may start including
-  PyOpenCL-based algorithms~~
-
-
 ## Adapt existing code for use
 
 These snippets and packages have already been written.  Some need to be
