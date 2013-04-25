@@ -95,3 +95,7 @@ who contributed.
 * Add examples to the gallery
 * Write topics for the [user guide](http://skimage.org/docs/dev/user_guide.html).
 * Integrate BiBTeX plugin into Sphinx build
+
+## Build and testing
+
+* Update Travis CI to also test examples in docs
