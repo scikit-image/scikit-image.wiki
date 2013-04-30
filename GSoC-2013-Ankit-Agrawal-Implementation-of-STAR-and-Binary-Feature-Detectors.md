@@ -28,10 +28,20 @@ I have been using many open source softwares for my daily programming purposes a
 (in progress)
 
 ## Contributions to scikit-image :
-(in progress)
+* Basic Pixelwise Image Transforms(WIP) https://github.com/scikit-image/scikit-image/pull/505
+* Resampling of nD arrays(WIP) https://github.com/scikit-image/scikit-image/pull/511  
+* Deprecating is_rgb and is_gray(WIP) https://github.com/scikit-image/scikit-image/pull/532
+
 
 ## Proposal Detailed Description :
 (in progress)
 
 ## Reference :
-(in progress)
+[(1)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
+
+[(2)](http://cvlabwww.epfl.ch/~lepetit/papers/calonder_eccv10.pdf) BRIEF: Binary Robust Independent
+Elementary Features
+
+[(3)](http://infoscience.epfl.ch/record/175537/files/2069.pdf) FREAK: Fast Retina Keypoint
+
+[(4)](http://www.robots.ox.ac.uk/~vgg/rg/papers/brisk.pdf) BRISK: Binary Robust Invariant Scalable Keypoints
