@@ -1,0 +1,37 @@
+##### This proposal is still in progress.
+
+## Contact and Username info:
+Name : Ankit Agrawal  
+Email : aaaagrawal@iitb.ac.in  
+github : [ankit-maverick](https://github.com/ankit-maverick)  
+IRC nick : AnkitAgrawal  
+Skype : aaaagrawal  
+Blog :  
+University : Indian Institute of Technology(IIT), Bombay  
+Major : Electrical Engineering with Masters in Communication and Signal Processing  
+Current Year : Third year  
+Expected Graduation date : June 2015  
+Degree : Dual Degree(B.Tech + Masters in 5 yrs)   
+
+## Proposal Title :
+### scikit-image : Implementation of STAR and Binary Feature Detectors 
+
+## Personal Bio :
+I am Ankit Agrawal, a third year student enrolled in a 5 year Dual Degree Program(B.Tech and Masters) in Electrical Engineering at IIT Bombay. My Masters specialization is in Communication and Signal Processing. I want to work on the idea of 'Implementation of STAR and Binary Feature Detectors'. The relevant coursework that I have done in the past related to this project are Linear Algebra, Image Processing, Machine Learning and Computer Vision. Python is the programming language I am most confident with. I also know C++, Java, Matlab and R and have used them in various projects.  
+
+I have been using many open source softwares for my daily programming purposes and have always felt the desire to contribute back to the open source community. The last few weeks have been very satisfying to me because of the learning curve I have ascended by writing good quality test-driven code in a collaborative environment while contributing to some open source projects in Python. Becoming a part of development team of such open source projects requires time to gain trust in the code you write and the decisions you make. Google Summer of Code provides a perfect platform for someone like me to become a part of well established open source project.
+
+## Proposal Abstract :
+(in progress)
+
+## Project Experience in Image Processing and Computer Vision :
+(in progress)
+
+## Contributions to scikit-image :
+(in progress)
+
+## Proposal Detailed Description :
+(in progress)
+
+## Reference :
+(in progress)
