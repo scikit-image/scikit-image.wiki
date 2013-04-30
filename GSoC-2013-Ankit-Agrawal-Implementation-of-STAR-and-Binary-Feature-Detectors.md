@@ -25,7 +25,10 @@ I have been using many open source softwares for my daily programming purposes a
 (in progress)
 
 ## Project Experience in Image Processing and Computer Vision :
-(in progress)
+
+* Image Processing course : [Mini-project 1](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project1.pdf) and [Mini-project 2](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project2.pdf) based on the paper '[Undersampled Radial MRI with Multiple Coils. Iterative Image Reconstruction Using a Total Variation Constraint](http://www-mrsrl.stanford.edu/studygroup/2/Files/Block_2007_Undersampled.pdf)'
+* Computer Vision Course Project(WIP) : [Parallel Tracking and Mapping in 3D](https://github.com/ankit-maverick/ComputerVisionProject) using Kinect based on [Parallel Tracking and Mapping for Small AR Workspaces](http://www.robots.ox.ac.uk/~lav/Papers/klein_murray_ismar2007/klein_murray_ismar2007.pdf)
+* Machine Learning competitions on [Kaggle](http://www.kaggle.com/users/43981/ankit-agrawal)
 
 ## Contributions to scikit-image :
 * Basic Pixelwise Image Transforms(WIP) https://github.com/scikit-image/scikit-image/pull/505
