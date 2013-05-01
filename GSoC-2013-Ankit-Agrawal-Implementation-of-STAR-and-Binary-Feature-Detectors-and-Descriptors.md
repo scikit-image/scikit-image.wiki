@@ -52,7 +52,7 @@ I don't have any other commitment during summer hence I will work the normal 40 
 ### Implementation Timeline :
 
 #### Community Bonding period(27th May - 16th June):
-Discussing the minor implementation details with the community. 
+
 
 ## Reference :
 [(1)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
