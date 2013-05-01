@@ -17,12 +17,12 @@ Degree : Dual Degree(B.Tech + Masters in 5 yrs)
 ### scikit-image : Implementation of STAR and Binary Feature Detectors and Descriptors
 
 ## Personal Bio :
-I am Ankit Agrawal, a third year student enrolled in a 5 year Dual Degree Program(B.Tech and Masters) in Electrical Engineering at IIT Bombay. My Masters specialization is in Communication and Signal Processing. I want to work on the idea of 'Implementation of STAR and Binary Feature Detectors and Descriptors'. The relevant coursework that I have done in the past related to this project are Linear Algebra, Image Processing, Machine Learning and Computer Vision. Python is the programming language I am most confident with. I also know C++, Java, Matlab and R and have used them in various projects.  
+I am Ankit Agrawal, a third year student enrolled in a 5 year Dual Degree Program(B.Tech and Masters) in Electrical Engineering at IIT Bombay. My Masters specialization is in Communication and Signal Processing and I intend to pursue my Master's project in Computer Vision for the next two years at my university. I want to work on the idea of 'Implementation of STAR and Binary Feature Detectors and Descriptors'. The relevant coursework that I have done in the past related to this project are Linear Algebra, Image Processing, Machine Learning and Computer Vision. Python is the programming language I am most confident with. I also know C++, Java, Matlab and R and have used them in various projects.  
 
 I have been using many open source softwares for my daily programming purposes and have always felt the desire to contribute back to the open source community. The last few weeks have been very satisfying to me because of the learning curve I have ascended by writing good quality test-driven code in a collaborative environment while contributing to some open source projects in Python. Becoming a part of development team of such open source projects requires time to gain trust in the code you write and the decisions you make. Google Summer of Code provides a perfect platform for someone like me to become a part of well established open source project.
 
 ## Proposal Abstract :
-Feature Detectors and Descriptors are at the center of many tasks in Image Processing and Computer Vision. Good Feature Detectors extract out the keypoints that are robust to image transformations like scaling, different viewpoints, change in intensity etc. Good Feature Descriptors extract a compact description of a keypoint which can be used to accurately match or correspond keypoints in multiple images and hence are widely used for tasks like Image Registration, Object Recognition and Tracking, Stereo Vision etc. This project focuses on implementing STAR(CenSurE) and Binary feature detectors and descriptors like BRIEF, BRISK and FREAK in scikit-image.
+Feature Detectors and Descriptors are at the center of many tasks in Image Processing and Computer Vision. Good Feature Detectors extract out the keypoints that are robust to image transformations like scaling, different viewpoints, change in intensity etc. Good Feature Descriptors extract a compact description of a keypoint which can be used to accurately match or correspond keypoints in multiple images and hence are widely used for tasks like Image Registration, Object Recognition and Tracking, Stereo Vision etc. This project focuses on implementing STAR(CenSurE) and Binary feature detectors and descriptors like BRIEF, BRISK and FREAK to extend the features module in scikit-image.
 
 ## Project Experience in Image Processing and Computer Vision :
 
@@ -42,24 +42,78 @@ Feature Detectors and Descriptors are at the center of many tasks in Image Proce
 By the end of the summer, I intend to have completed the implementations of the following functions:
 * STAR(CenSurE) feature detector
 * FREAK feature point descriptor
-* BRIEF feature point descriptor
-* BRISK feature point detector and descriptor
-* (If time remains) Descriptor Matcher
+* BRIEF feature point descriptor and descriptor Matcher
+* BRISK feature point detector, descriptor
 
 ### Commitment and Communication :
+
 I don't have any other commitment during summer hence I will work the normal 40 hr/week throughout the summer. I will commit at least four times a week to ensure that my code is reviewed regularly by the mentors and I can work on the received feedback immediately. I will reply to mails within 12 hrs of their reception. I will report my weekly progress on this blog.
 
 ### Implementation Timeline :
-(in progress)
+I have allotted relatively more time for the first two tasks as compared to the last two as I feel that I would have gained more familiarity and fluency with the implementation framework after implementing STAR detector and FREAK descriptor before the midterm evaluations.
+
+#### Community Bonding period (27th May - 16th June):
+Reading the papers in the reference section more thoroughly. Discussing minor implementation details with the community. Start working on implementing STAR detector to get a headstart.
+
+#### Week 1, 2 and 3 (17th June - 7th July):
+Adding the STAR feature detector in the first two weeks.
+* Difference of Boxes
+* Line Suppression
+* Non Maximal Suppression  
+
+Last week for improving the implementation, adding tests and documentation.
+
+#### Week 4, 5 and 6 (8th July - 28th July):
+Implementing the FREAK descriptor in the first two weeks.
+* Coarse to Fine Ordering of Difference of Gaussians
+* Saccadic Search
+* Rotation Estimation of Keypoint  
+
+Last week for improving the implementation, adding tests and documentation.
+
+#### Midterm Evaluation (29th July - 2nd Aug):
+Buffer Period. Finishing off any previous incomplete work. Adding Examples. 
+
+#### Week 7 and 8 (3rd Aug - 16th Aug):
+Implementing the BRIEF descriptor and Matcher in the first week.
+* Image Smoothing
+* Sampling Binary tests
+* Hamming Distance based Matching  
+
+Improving the implementation, adding tests and documentation in the second week.
+
+#### Week 9, 10, 11 and 12(17th Aug - 13th Sep):
+Adding BRISK keypoint detector in first two weeks.
+* Scale Space Pyramid layers
+* Keypoint Detection using FAST
+* Non Maximal Suppression in Scale Space
+* Layered Scoring and Maxima Detection
+* Least Square fitting on Score Patches
+* Image Interpolation  
+
+BRISK Descriptor in the third week.
+* Sampling and Local Gradient Estimation
+* Characteristic Pattern Direction estimation
+* Building the descriptor as a bit vector  
+
+Last week for improving the implementation, adding tests and documentation.
+
+#### Endterm Evaluation Preparation (14th Sep - 23rd Sep):
+Buffer Period. Finishing off any previous incomplete work. Adding Examples.
+
+#### Post GSoC:
+Implementing Descriptor Matchers like FLANN, Brute Force Matcher etc.
 
 ## Reference :
 [(1)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
 
-[(2)](http://cvlabwww.epfl.ch/~lepetit/papers/calonder_eccv10.pdf) BRIEF: Binary Robust Independent
-Elementary Features
+[(2)](http://infoscience.epfl.ch/record/175537/files/2069.pdf) FREAK: Fast Retina Keypoint
 
-[(3)](http://infoscience.epfl.ch/record/175537/files/2069.pdf) FREAK: Fast Retina Keypoint
+[(3)](http://cvlabwww.epfl.ch/~lepetit/papers/calonder_eccv10.pdf) BRIEF: Binary Robust Independent
+Elementary Features
 
 [(4)](http://www.robots.ox.ac.uk/~vgg/rg/papers/brisk.pdf) BRISK: Binary Robust Invariant Scalable Keypoints
 
 [(5)](http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf) Computer Vision by Richard Szeliski, Page no. 205, Chapter 4, Feature detection and matching
+
+[(6)](http://docs.opencv.org/modules/features2d/doc/features2d.html), [(7)](https://github.com/Itseez/opencv/tree/master/modules/features2d/src) OpenCV features2D module
