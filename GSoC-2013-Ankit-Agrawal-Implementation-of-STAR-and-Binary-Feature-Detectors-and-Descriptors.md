@@ -41,8 +41,8 @@ Feature Detectors and Descriptors are at the center of many tasks of Image Proce
 ### Deliverables :
 By the end of the summer, I intend to have completed the implementations of the following functions:
 * STAR(CenSurE) feature detector
-* BRIEF feature point descriptor
 * FREAK feature point descriptor
+* BRIEF feature point descriptor
 * BRISK feature point detector and descriptor
 * (If time remains) Descriptor Matcher
 
