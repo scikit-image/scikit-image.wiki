@@ -50,9 +50,7 @@ By the end of the summer, I intend to have completed the implementations of the 
 I don't have any other commitment during summer hence I will work the normal 40 hr/week throughout the summer. I will commit at least four times a week to ensure that my code is reviewed regularly by the mentors and I can work on the received feedback immediately. I will reply to mails within 12 hrs of their reception. I will report my weekly progress on this blog.
 
 ### Implementation Timeline :
-
-#### Community Bonding period(27th May - 16th June):
-
+(in progress)
 
 ## Reference :
 [(1)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
