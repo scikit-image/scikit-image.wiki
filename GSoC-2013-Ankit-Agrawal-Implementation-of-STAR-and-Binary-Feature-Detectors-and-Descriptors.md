@@ -39,13 +39,20 @@ Feature Detectors and Descriptors are at the center of many tasks of Image Proce
 ## Proposal Detailed Description :
 
 ### Deliverables :
-By the end of the summer, I intend to have delivered the functions for the following :
-* STAR(CenSurE) feature detectors
+By the end of the summer, I intend to have completed the implementations of the following functions:
+* STAR(CenSurE) feature detector
 * BRIEF feature point descriptor
-* 
+* FREAK feature point descriptor
+* BRISK feature point detector and descriptor
+* (If time remains) Descriptor Matcher
+
 ### Commitment and Communication :
+I don't have any other commitment during summer hence I will work the normal 40 hr/week throughout the summer. I will commit at least four times a week to ensure that my code is reviewed regularly by the mentors and I can work on the received feedback immediately. I will reply to mails within 12 hrs of their reception. I will report my weekly progress on this blog.
 
 ### Implementation Timeline :
+
+#### Community Bonding period(27th May - 16th June):
+Discussing the minor implementation details with the community. 
 
 ## Reference :
 [(1)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
@@ -56,3 +63,5 @@ Elementary Features
 [(3)](http://infoscience.epfl.ch/record/175537/files/2069.pdf) FREAK: Fast Retina Keypoint
 
 [(4)](http://www.robots.ox.ac.uk/~vgg/rg/papers/brisk.pdf) BRISK: Binary Robust Invariant Scalable Keypoints
+
+[(5)](http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf) Computer Vision by Richard Szeliski, Page no. 205, Chapter 4, Feature detection and matching
