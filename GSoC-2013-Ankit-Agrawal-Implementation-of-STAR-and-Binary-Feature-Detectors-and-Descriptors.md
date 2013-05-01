@@ -6,7 +6,7 @@ Email : aaaagrawal@iitb.ac.in
 github : [ankit-maverick](https://github.com/ankit-maverick)  
 IRC nick : AnkitAgrawal  
 Skype : aaaagrawal  
-Blog :  
+Blog : http://skimager.blogspot.com
 University : Indian Institute of Technology(IIT), Bombay  
 Major : Electrical Engineering with Masters in Communication and Signal Processing  
 Current Year : Third year  
@@ -47,7 +47,7 @@ By the end of the summer, I intend to have completed the implementations of the 
 
 ### Commitment and Communication :
 
-I don't have any other commitment during summer hence I will work the normal 40 hr/week throughout the summer. I will commit at least four times a week to ensure that my code is reviewed regularly by the mentors and I can work on the received feedback immediately. I will reply to mails within 12 hrs of their reception. I will report my weekly progress on this blog.
+I don't have any other commitment during summer hence I will work the normal 40 hr/week throughout the summer. I will commit at least four times a week to ensure that my code is reviewed regularly by the mentors and I can work on the received feedback immediately. I will reply to mails within 12 hrs of their reception. I will report my weekly progress [on this blog](http://skimager.blogspot.com).
 
 ### Implementation Timeline :
 I have allotted relatively more time for the first two tasks as compared to the last two as I feel that I would have gained more familiarity and fluency with the implementation framework after implementing STAR detector and FREAK descriptor before the midterm evaluations.
