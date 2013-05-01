@@ -6,7 +6,7 @@ Email : aaaagrawal@iitb.ac.in
 github : [ankit-maverick](https://github.com/ankit-maverick)  
 IRC nick : AnkitAgrawal  
 Skype : aaaagrawal  
-Blog : http://skimager.blogspot.com
+Blog : http://skimager.blogspot.com  
 University : Indian Institute of Technology(IIT), Bombay  
 Major : Electrical Engineering with Masters in Communication and Signal Processing  
 Current Year : Third year  
