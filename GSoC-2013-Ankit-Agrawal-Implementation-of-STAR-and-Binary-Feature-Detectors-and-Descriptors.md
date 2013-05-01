@@ -103,7 +103,7 @@ Last week for improving the implementation, adding tests and documentation.
 Buffer Period. Finishing off any previous incomplete work. Adding Examples.
 
 #### Post GSoC:
-Implementing Descriptor Matchers like FLANN, Brute Force Matcher etc.
+Implementing Descriptor Matchers like FLANN, Brute Force Matcher that can be used for Image Registration, Object Recognition etc.
 
 ## Reference :
 [(1)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
