@@ -62,7 +62,7 @@ I have allotted relatively more time for the first task as compared to the other
 
 #### Week 1, 2 and 3 (17th June - 7th July):
 
-* Implementing the BRIEF Descriptor and Matcher in the first two weeks.
+* Implementing the BRIEF Descriptor and Matcher[1] in the first two weeks.
    * Image Smoothing
    * Sampling Binary tests
    * Hamming Distance based Matching  
@@ -70,7 +70,7 @@ I have allotted relatively more time for the first task as compared to the other
 
 #### Week 4, 5 and 6 (8th July - 28th July):
 
-* Adding the STAR feature detector in the first two weeks.
+* Adding the STAR feature detector[2] in the first two weeks.
    * Difference of Boxes
    * Line Suppression
    * Non Maximal Suppression
@@ -82,13 +82,13 @@ I have allotted relatively more time for the first task as compared to the other
 * Adding Examples  
 
 #### Week 7 and 8 (3rd Aug - 16th Aug):
-* Implementing ORB(Oriented BRIEF) descriptor in the first week.
+* Implementing ORB(Oriented BRIEF) descriptor[3] in the first week.
    * Steered BRIEF
    * Greedy search to obtain rBRIEF
 * Second week for improving the implementation, adding tests and documentation.
 
 #### Week 9, 10, 11 and 12(17th Aug - 13th Sep):
-* Implementing the FREAK descriptor in the first three weeks.
+* Implementing the FREAK descriptor[4] in the first three weeks.
    * Coarse to Fine Ordering of Difference of Gaussians
    * Saccadic Search
    * Rotation Estimation of Keypoint  
@@ -101,9 +101,9 @@ I have allotted relatively more time for the first task as compared to the other
 * Adding Examples  
 
 #### Post GSoC:
-* Implementing FAST feature detector, BRISK feature detector and descriptor
-* Implementing a face detection algorithm for scikit-image
-* Implementing Descriptor Matchers like FLANN, Brute Force Matcher that can be used for Image Registration, Object Recognition etc.
+* Implementing FAST feature detector[9], BRISK feature detector and descriptor[10]
+* Implementing face detection algorithm in scikit-image
+* Implementing Descriptor Matchers[7] like FLANN, Brute Force Matcher that can be used for Image Registration, Object Recognition etc.
 
 ## Reference :
 
@@ -121,3 +121,7 @@ Elementary Features
 [(6)](http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf) Computer Vision by Richard Szeliski, Page no. 205, Chapter 4, Feature detection and matching
 
 [(7)](http://docs.opencv.org/modules/features2d/doc/features2d.html), [(8)](https://github.com/Itseez/opencv/tree/master/modules/features2d/src) OpenCV features2D module
+
+[(9)](http://web.eecs.umich.edu/~silvio/teaching/EECS598_2010/slides/11_16_Hao.pdf) FAST Corner Detection
+
+[(10)](http://www.robots.ox.ac.uk/~vgg/rg/papers/brisk.pdf) BRISK: Binary Robust Invariant Scalable Keypoints
