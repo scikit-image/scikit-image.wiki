@@ -57,7 +57,7 @@ I have allotted relatively more time for the first task as compared to the other
 #### Community Bonding period (27th May - 16th June):
 * Reading the papers in the reference section more thoroughly.
 * Discussing implementation details with the mentors and community.
-* Start working on implementing BRIEF descriptor to get a headstart.
+* Start working on implementing BRIEF descriptor to get a head-start.
 
 #### Week 1, 2 and 3 (17th June - 7th July):
 
@@ -65,7 +65,7 @@ I have allotted relatively more time for the first task as compared to the other
    * Image Smoothing
    * Sampling Binary tests
    * Hamming Distance based Matching  
-* Improving the implementation, adding tests and documentation in the second week.
+* Improving the implementation, adding tests and documentation in the third week.
 
 #### Week 4, 5 and 6 (8th July - 28th July):
 
@@ -76,9 +76,9 @@ I have allotted relatively more time for the first task as compared to the other
 * Last week for improving the implementation, adding tests and documentation.
 
 #### Midterm Evaluation (29th July - 2nd Aug):
-* Buffer Period
-   * Finishing off any previous incomplete work.
-   * Adding Examples. 
+* Buffer Period to Finishing off any previous incomplete work
+* Code Optimization
+* Adding Examples  
 
 #### Week 7 and 8 (3rd Aug - 16th Aug):
 
@@ -92,9 +92,9 @@ I have allotted relatively more time for the first task as compared to the other
 * Last week for improving the implementation, adding tests and documentation.
 
 #### Endterm Evaluation Preparation (14th Sep - 23rd Sep):
-* Buffer Period
-   * Finishing off any previous incomplete work.
-   * Adding Examples. 
+* Buffer Period to Finishing off any previous incomplete work
+* Code Optimization
+* Adding Examples  
 
 #### Post GSoC:
 Implementing Descriptor Matchers like FLANN, Brute Force Matcher that can be used for Image Registration, Object Recognition etc.
@@ -110,6 +110,8 @@ Elementary Features
 
 [(4)](http://infoscience.epfl.ch/record/175537/files/2069.pdf) FREAK: Fast Retina Keypoint
 
-[(5)](http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf) Computer Vision by Richard Szeliski, Page no. 205, Chapter 4, Feature detection and matching
+[(5)](http://www.cs.unc.edu/~jheinly/publications/eccv2012-heinly.pdf) Comparative Evaluation of Binary Features 
 
-[(6)](http://docs.opencv.org/modules/features2d/doc/features2d.html), [(7)](https://github.com/Itseez/opencv/tree/master/modules/features2d/src) OpenCV features2D module
+[(6)](http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf) Computer Vision by Richard Szeliski, Page no. 205, Chapter 4, Feature detection and matching
+
+[(7)](http://docs.opencv.org/modules/features2d/doc/features2d.html), [(8)](https://github.com/Itseez/opencv/tree/master/modules/features2d/src) OpenCV features2D module
