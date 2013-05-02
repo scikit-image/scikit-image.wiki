@@ -48,13 +48,14 @@ By the end of the summer, I intend to have completed the implementations of the 
 
 ### Commitment and Communication :
 
-I don't have any other commitment during summer hence I will work the normal 40 hr/week throughout the summer. I will commit at least four times a week to ensure that my code is reviewed regularly by the mentors and I can work on the received feedback immediately. I will reply to mails within 12 hrs of their reception. I will report my weekly progress [on this blog](http://skimager.blogspot.com).
+I don't have any other commitment during summer hence I will work the normal 40 hr/week throughout the summer. I will commit at least four times a week to ensure that my code is reviewed regularly by the mentors and I can work on the received feedback immediately. I will reply to mails within 12 hrs of their reception. I will report my weekly progress on [this blog](http://skimager.blogspot.com).
 
 ### Implementation Timeline :
 
 I have allotted relatively more time for the first task as compared to the others as I feel that I would have gained more familiarity and fluency with the implementation framework after implementing BRIEF descriptor in the first three weeks.
 
 #### Community Bonding period (27th May - 16th June):
+
 * Reading the papers in the reference section more thoroughly.
 * Discussing implementation details with mentors and the community.
 * Start working on implementing BRIEF descriptor to get a head-start.
@@ -76,28 +77,33 @@ I have allotted relatively more time for the first task as compared to the other
 * Third week for improving the implementation, adding tests and documentation.
 
 #### Midterm Evaluation (29th July - 2nd Aug):
-* Buffer Period to finish off any previous incomplete work
+* Buffer period to finish off any previous incomplete work
 * Code Optimization
 * Adding Examples  
 
 #### Week 7 and 8 (3rd Aug - 16th Aug):
-
+* Implementing ORB(Oriented BRIEF) descriptor in the first week.
+   * Steered BRIEF
+   * Greedy search to obtain rBRIEF
+* Second week for improving the implementation, adding tests and documentation.
 
 #### Week 9, 10, 11 and 12(17th Aug - 13th Sep):
-* Implementing the FREAK descriptor in the first two weeks.
+* Implementing the FREAK descriptor in the first three weeks.
    * Coarse to Fine Ordering of Difference of Gaussians
    * Saccadic Search
    * Rotation Estimation of Keypoint  
 
-* Last week for improving the implementation, adding tests and documentation.
+* Fourth week for improving the implementation, adding tests and documentation.
 
 #### Endterm Evaluation Preparation (14th Sep - 23rd Sep):
-* Buffer Period to finish off any previous incomplete work
+* Buffer period to finish off any previous incomplete work
 * Code Optimization
 * Adding Examples  
 
 #### Post GSoC:
-Implementing Descriptor Matchers like FLANN, Brute Force Matcher that can be used for Image Registration, Object Recognition etc.
+* Implementing FAST feature detector, BRISK feature detector and descriptor
+* Implementing a face detection algorithm for scikit-image
+* Implementing Descriptor Matchers like FLANN, Brute Force Matcher that can be used for Image Registration, Object Recognition etc.
 
 ## Reference :
 
