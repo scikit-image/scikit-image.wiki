@@ -91,8 +91,7 @@ I have allotted relatively more time for the first task as compared to the other
 * Implementing the FREAK descriptor[4] in the first three weeks.
    * Coarse to Fine Ordering of Difference of Gaussians
    * Saccadic Search
-   * Rotation Estimation of Keypoint  
-
+   * Rotation Estimation of Keypoint
 * Fourth week for improving the implementation, adding tests and documentation.
 
 #### Endterm Evaluation Preparation (14th Sep - 23rd Sep):
