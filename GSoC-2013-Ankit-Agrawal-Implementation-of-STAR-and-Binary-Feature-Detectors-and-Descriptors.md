@@ -101,7 +101,7 @@ I have allotted relatively more time for the first task as compared to the other
 
 #### Post GSoC:
 * Implementing FAST feature detector[9], BRISK feature detector and descriptor[10]
-* Implementing face detection algorithm in scikit-image
+* Implementing Machine Learning based Computer Vision algorithms like face detection in scikit-image
 * Implementing Descriptor Matchers[7] like FLANN, Brute Force Matcher that can be used for Image Registration, Object Recognition etc.
 
 ## Reference :
