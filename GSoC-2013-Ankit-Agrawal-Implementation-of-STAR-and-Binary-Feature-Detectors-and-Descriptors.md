@@ -26,8 +26,8 @@ Feature Detectors and Descriptors are at the center of many tasks in Image Proce
 
 ## Related Project Experience :
 
-* Image Processing course : [Mini-project 1](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project1.pdf) and [Mini-project 2](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project2.pdf) based on the paper '[Undersampled Radial MRI with Multiple Coils. Iterative Image Reconstruction Using a Total Variation Constraint](http://www-mrsrl.stanford.edu/studygroup/2/Files/Block_2007_Undersampled.pdf)'
-* Computer Vision Course Project(WIP) : [Parallel Tracking and Mapping in 3D](https://github.com/ankit-maverick/ComputerVisionProject) using Kinect based on the paper '[Parallel Tracking and Mapping for Small AR Workspaces]'(http://www.robots.ox.ac.uk/~lav/Papers/klein_murray_ismar2007/klein_murray_ismar2007.pdf)
+* Image Processing course : [Mini-project 1](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project1.pdf) and [Mini-project 2](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project2.pdf) based on the paper '[Undersampled Radial MRI with Multiple Coils. Iterative Image Reconstruction Using a Total Variation Constraint](http://www-mrsrl.stanford.edu/studygroup/2/Files/Block_2007_Undersampled.pdf)' in MATLAB
+* Computer Vision Course Project(WIP) : [Parallel Tracking and Mapping in 3D](https://github.com/ankit-maverick/ComputerVisionProject) using Kinect based on the paper '[Parallel Tracking and Mapping for Small AR Workspaces]'(http://www.robots.ox.ac.uk/~lav/Papers/klein_murray_ismar2007/klein_murray_ismar2007.pdf) using OpenCV and Point Cloud Library
 * Implementation of [Search Engine features](https://github.com/ankit-maverick/InformationRetrievalassignment) : Predicting Similar Queries, Query Auto-completion, Spell checker using 20M query data from AOL
 * Machine Learning competitions on [Kaggle](http://www.kaggle.com/users/43981/ankit-agrawal)
 
@@ -44,7 +44,7 @@ By the end of the summer, I intend to have completed the implementations of the 
 * BRIEF feature point descriptor and descriptor Matcher
 * STAR(CenSurE) feature detector
 * ORB(Oriented BRIEF) feature descriptor
-* FREAK feature point descriptor
+* FREAK feature descriptor
 
 ### Commitment and Communication :
 
@@ -56,7 +56,7 @@ I have allotted relatively more time for the first task as compared to the other
 
 #### Community Bonding period (27th May - 16th June):
 * Reading the papers in the reference section more thoroughly.
-* Discussing implementation details with the mentors and community.
+* Discussing implementation details with mentors and the community.
 * Start working on implementing BRIEF descriptor to get a head-start.
 
 #### Week 1, 2 and 3 (17th June - 7th July):
@@ -104,9 +104,9 @@ Implementing Descriptor Matchers like FLANN, Brute Force Matcher that can be use
 [(1)](http://cvlabwww.epfl.ch/~lepetit/papers/calonder_eccv10.pdf) BRIEF: Binary Robust Independent
 Elementary Features
 
-[(2)](http://www.vision.cs.chubu.ac.jp/CV-R/pdf/Rublee_iccv2011.pdf) ORB: an efﬁcient alternative to SIFT or SURF
+[(2)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
 
-[(3)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
+[(3)](http://www.vision.cs.chubu.ac.jp/CV-R/pdf/Rublee_iccv2011.pdf) ORB: an efﬁcient alternative to SIFT or SURF
 
 [(4)](http://infoscience.epfl.ch/record/175537/files/2069.pdf) FREAK: Fast Retina Keypoint
 
