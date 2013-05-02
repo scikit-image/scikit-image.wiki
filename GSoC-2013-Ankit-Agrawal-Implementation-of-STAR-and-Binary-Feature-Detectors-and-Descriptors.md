@@ -51,12 +51,20 @@ By the end of the summer, I intend to have completed the implementations of the 
 I don't have any other commitment during summer hence I will work the normal 40 hr/week throughout the summer. I will commit at least four times a week to ensure that my code is reviewed regularly by the mentors and I can work on the received feedback immediately. I will reply to mails within 12 hrs of their reception. I will report my weekly progress [on this blog](http://skimager.blogspot.com).
 
 ### Implementation Timeline :
-I have allotted relatively more time for the first two tasks as compared to the last two as I feel that I would have gained more familiarity and fluency with the implementation framework after implementing STAR detector and FREAK descriptor before the midterm evaluations.
+
+I have allotted relatively more time for the first two tasks as compared to the last two as I feel that I would have gained more familiarity and fluency with the implementation framework after implementing BRIEF and ORB descriptor before the midterm evaluations.
 
 #### Community Bonding period (27th May - 16th June):
 Reading the papers in the reference section more thoroughly. Discussing minor implementation details with the community. Start working on implementing STAR detector to get a headstart.
 
 #### Week 1, 2 and 3 (17th June - 7th July):
+
+* Implementing the BRIEF descriptor and Matcher in the first two weeks.
+* * Image Smoothing
+* Sampling Binary tests
+* Hamming Distance based Matching  
+
+Improving the implementation, adding tests and documentation in the second week.
 Adding the STAR feature detector in the first two weeks.
 * Difference of Boxes
 * Line Suppression
@@ -65,6 +73,12 @@ Adding the STAR feature detector in the first two weeks.
 Last week for improving the implementation, adding tests and documentation.
 
 #### Week 4, 5 and 6 (8th July - 28th July):
+
+Adding the STAR feature detector in the first two weeks.
+* Difference of Boxes
+* Line Suppression
+* Non Maximal Suppression
+
 Implementing the FREAK descriptor in the first two weeks.
 * Coarse to Fine Ordering of Difference of Gaussians
 * Saccadic Search
@@ -76,12 +90,12 @@ Last week for improving the implementation, adding tests and documentation.
 Buffer Period. Finishing off any previous incomplete work. Adding Examples. 
 
 #### Week 7 and 8 (3rd Aug - 16th Aug):
-Implementing the BRIEF descriptor and Matcher in the first week.
-* Image Smoothing
-* Sampling Binary tests
-* Hamming Distance based Matching  
 
 Improving the implementation, adding tests and documentation in the second week.
+Adding the STAR feature detector in the first two weeks.
+* Difference of Boxes
+* Line Suppression
+* Non Maximal Suppression
 
 #### Week 9, 10, 11 and 12(17th Aug - 13th Sep):
 Adding BRISK keypoint detector in first two weeks.
@@ -106,14 +120,15 @@ Buffer Period. Finishing off any previous incomplete work. Adding Examples.
 Implementing Descriptor Matchers like FLANN, Brute Force Matcher that can be used for Image Registration, Object Recognition etc.
 
 ## Reference :
-[(1)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
 
-[(2)](http://infoscience.epfl.ch/record/175537/files/2069.pdf) FREAK: Fast Retina Keypoint
-
-[(3)](http://cvlabwww.epfl.ch/~lepetit/papers/calonder_eccv10.pdf) BRIEF: Binary Robust Independent
+[(1)](http://cvlabwww.epfl.ch/~lepetit/papers/calonder_eccv10.pdf) BRIEF: Binary Robust Independent
 Elementary Features
 
-[(4)](http://www.vision.cs.chubu.ac.jp/CV-R/pdf/Rublee_iccv2011.pdf) ORB: an efﬁcient alternative to SIFT or SURF
+[(2)](http://www.vision.cs.chubu.ac.jp/CV-R/pdf/Rublee_iccv2011.pdf) ORB: an efﬁcient alternative to SIFT or SURF
+
+[(3)](http://link.springer.com/content/pdf/10.1007%2F978-3-540-88693-8_8.pdf) CenSurE: Center Surround Extremas for Realtime Feature Detection and Matching
+
+[(4)](http://infoscience.epfl.ch/record/175537/files/2069.pdf) FREAK: Fast Retina Keypoint
 
 [(5)](http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf) Computer Vision by Richard Szeliski, Page no. 205, Chapter 4, Feature detection and matching
 
