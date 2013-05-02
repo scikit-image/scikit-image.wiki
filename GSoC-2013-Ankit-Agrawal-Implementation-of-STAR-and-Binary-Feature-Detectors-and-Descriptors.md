@@ -40,7 +40,7 @@ Feature Detectors and Descriptors are at the center of many tasks in Image Proce
 ## Proposal Detailed Description :
 
 ### Deliverables :
-By the end of the summer, I intend to have completed the implementations of the following functions:
+By the end of the summer, I intend to have completed the implementations of the following feature detectors and descriptors :
 * BRIEF feature point descriptor and descriptor Matcher
 * STAR(CenSurE) feature detector
 * ORB(Oriented BRIEF) feature descriptor
