@@ -1,4 +1,3 @@
-##### This proposal is still in progress.
 
 ## Contact and Username info:
 Name : Ankit Agrawal  
