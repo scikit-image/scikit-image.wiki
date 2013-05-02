@@ -61,7 +61,7 @@ I have allotted relatively more time for the first task as compared to the other
 
 #### Week 1, 2 and 3 (17th June - 7th July):
 
-* Implementing the BRIEF descriptor and Matcher in the first two weeks.
+* Implementing the BRIEF Descriptor and Matcher in the first two weeks.
    * Image Smoothing
    * Sampling Binary tests
    * Hamming Distance based Matching  
@@ -73,10 +73,10 @@ I have allotted relatively more time for the first task as compared to the other
    * Difference of Boxes
    * Line Suppression
    * Non Maximal Suppression
-* Last week for improving the implementation, adding tests and documentation.
+* Third week for improving the implementation, adding tests and documentation.
 
 #### Midterm Evaluation (29th July - 2nd Aug):
-* Buffer Period to Finishing off any previous incomplete work
+* Buffer Period to finish off any previous incomplete work
 * Code Optimization
 * Adding Examples  
 
@@ -92,7 +92,7 @@ I have allotted relatively more time for the first task as compared to the other
 * Last week for improving the implementation, adding tests and documentation.
 
 #### Endterm Evaluation Preparation (14th Sep - 23rd Sep):
-* Buffer Period to Finishing off any previous incomplete work
+* Buffer Period to finish off any previous incomplete work
 * Code Optimization
 * Adding Examples  
 
