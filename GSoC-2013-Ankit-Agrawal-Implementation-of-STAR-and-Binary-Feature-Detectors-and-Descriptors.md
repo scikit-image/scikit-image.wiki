@@ -55,7 +55,9 @@ I don't have any other commitment during summer hence I will work the normal 40 
 I have allotted relatively more time for the first task as compared to the others as I feel that I would have gained more familiarity and fluency with the implementation framework after implementing BRIEF descriptor in the first three weeks.
 
 #### Community Bonding period (27th May - 16th June):
-Reading the papers in the reference section more thoroughly. Discussing minor implementation details with the community. Start working on implementing BRIEF descriptor to get a headstart.
+* Reading the papers in the reference section more thoroughly.
+* Discussing implementation details with the mentors and community.
+* Start working on implementing BRIEF descriptor to get a headstart.
 
 #### Week 1, 2 and 3 (17th June - 7th July):
 
@@ -63,58 +65,36 @@ Reading the papers in the reference section more thoroughly. Discussing minor im
    * Image Smoothing
    * Sampling Binary tests
    * Hamming Distance based Matching  
-
-Improving the implementation, adding tests and documentation in the second week.
-Adding the STAR feature detector in the first two weeks.
-* Difference of Boxes
-* Line Suppression
-* Non Maximal Suppression  
-
-Last week for improving the implementation, adding tests and documentation.
+* Improving the implementation, adding tests and documentation in the second week.
 
 #### Week 4, 5 and 6 (8th July - 28th July):
 
-Adding the STAR feature detector in the first two weeks.
-* Difference of Boxes
-* Line Suppression
-* Non Maximal Suppression
-
-Implementing the FREAK descriptor in the first two weeks.
-* Coarse to Fine Ordering of Difference of Gaussians
-* Saccadic Search
-* Rotation Estimation of Keypoint  
-
-Last week for improving the implementation, adding tests and documentation.
+* Adding the STAR feature detector in the first two weeks.
+   * Difference of Boxes
+   * Line Suppression
+   * Non Maximal Suppression
+* Last week for improving the implementation, adding tests and documentation.
 
 #### Midterm Evaluation (29th July - 2nd Aug):
-Buffer Period. Finishing off any previous incomplete work. Adding Examples. 
+* Buffer Period
+   * Finishing off any previous incomplete work.
+   * Adding Examples. 
 
 #### Week 7 and 8 (3rd Aug - 16th Aug):
 
-Improving the implementation, adding tests and documentation in the second week.
-Adding the STAR feature detector in the first two weeks.
-* Difference of Boxes
-* Line Suppression
-* Non Maximal Suppression
 
 #### Week 9, 10, 11 and 12(17th Aug - 13th Sep):
-Adding BRISK keypoint detector in first two weeks.
-* Scale Space Pyramid layers
-* Keypoint Detection using FAST
-* Non Maximal Suppression in Scale Space
-* Layered Scoring and Maxima Detection
-* Least Square fitting on Score Patches
-* Image Interpolation  
+* Implementing the FREAK descriptor in the first two weeks.
+   * Coarse to Fine Ordering of Difference of Gaussians
+   * Saccadic Search
+   * Rotation Estimation of Keypoint  
 
-BRISK Descriptor in the third week.
-* Sampling and Local Gradient Estimation
-* Characteristic Pattern Direction estimation
-* Building the descriptor as a bit vector  
-
-Last week for improving the implementation, adding tests and documentation.
+* Last week for improving the implementation, adding tests and documentation.
 
 #### Endterm Evaluation Preparation (14th Sep - 23rd Sep):
-Buffer Period. Finishing off any previous incomplete work. Adding Examples.
+* Buffer Period
+   * Finishing off any previous incomplete work.
+   * Adding Examples. 
 
 #### Post GSoC:
 Implementing Descriptor Matchers like FLANN, Brute Force Matcher that can be used for Image Registration, Object Recognition etc.
