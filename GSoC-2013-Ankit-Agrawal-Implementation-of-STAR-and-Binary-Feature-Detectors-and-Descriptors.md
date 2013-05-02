@@ -22,7 +22,7 @@ I am Ankit Agrawal, a third year student enrolled in a 5 year Dual Degree Progra
 I have been using many open source softwares for my daily programming purposes and have always felt the desire to contribute back to the open source community. The last few weeks have been very satisfying to me because of the learning curve I have ascended by writing good quality test-driven code in a collaborative environment while contributing to some open source projects in Python. Becoming a part of development team of such open source projects requires time to gain trust in the code you write and the decisions you make. Google Summer of Code provides a perfect platform for someone like me to become a part of well established open source project.
 
 ## Proposal Abstract :
-Feature Detectors and Descriptors are at the center of many tasks in Image Processing and Computer Vision. Good Feature Detectors extract out the keypoints that are robust to image transformations like scaling, different viewpoints, change in intensity etc. Good Feature Descriptors extract a compact description of a keypoint which can be used to accurately match or correspond keypoints in multiple images and hence are widely used for tasks like Image Registration, Object Recognition and Tracking, Stereo Vision etc. This project focuses on implementing STAR(CenSurE) and Binary feature detectors and descriptors like BRIEF, ORB(Oriented Brief) and FREAK to extend the features module in scikit-image.
+Feature Detectors and Descriptors are at the center of many tasks in Image Processing and Computer Vision. Good Feature Detectors extract out the keypoints that are robust to image transformations like scaling, different viewpoints, change in intensity etc. Good Feature Descriptors extract a compact description of a keypoint which can be used to accurately match or correspond keypoints in multiple images and hence are widely used for tasks like Image Registration, Object Recognition and Tracking, Stereo Vision etc. This project focuses on implementing STAR(CenSurE) and Binary feature detectors and descriptors like BRIEF, ORB(Oriented BRIEF) and FREAK to extend the features module in scikit-image.
 
 ## Related Project Experience :
 
@@ -41,10 +41,10 @@ Feature Detectors and Descriptors are at the center of many tasks in Image Proce
 
 ### Deliverables :
 By the end of the summer, I intend to have completed the implementations of the following functions:
-* STAR(CenSurE) feature detector
-* FREAK feature point descriptor
 * BRIEF feature point descriptor and descriptor Matcher
-* BRISK feature point detector, descriptor
+* STAR(CenSurE) feature detector
+* ORB(Oriented BRIEF) feature descriptor
+* FREAK feature point descriptor
 
 ### Commitment and Communication :
 
@@ -52,17 +52,17 @@ I don't have any other commitment during summer hence I will work the normal 40 
 
 ### Implementation Timeline :
 
-I have allotted relatively more time for the first two tasks as compared to the last two as I feel that I would have gained more familiarity and fluency with the implementation framework after implementing BRIEF and ORB descriptor before the midterm evaluations.
+I have allotted relatively more time for the first task as compared to the others as I feel that I would have gained more familiarity and fluency with the implementation framework after implementing BRIEF descriptor in the first three weeks.
 
 #### Community Bonding period (27th May - 16th June):
-Reading the papers in the reference section more thoroughly. Discussing minor implementation details with the community. Start working on implementing STAR detector to get a headstart.
+Reading the papers in the reference section more thoroughly. Discussing minor implementation details with the community. Start working on implementing BRIEF descriptor to get a headstart.
 
 #### Week 1, 2 and 3 (17th June - 7th July):
 
 * Implementing the BRIEF descriptor and Matcher in the first two weeks.
-* * Image Smoothing
-* Sampling Binary tests
-* Hamming Distance based Matching  
+   * Image Smoothing
+   * Sampling Binary tests
+   * Hamming Distance based Matching  
 
 Improving the implementation, adding tests and documentation in the second week.
 Adding the STAR feature detector in the first two weeks.
