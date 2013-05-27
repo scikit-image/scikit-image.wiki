@@ -1,0 +1,1 @@
+- Port to Python 3 without ``2to3`` (also see [this PR](https://github.com/scikit-image/scikit-image/pull/538#issuecomment-17140608)).
