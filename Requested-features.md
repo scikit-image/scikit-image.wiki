@@ -11,7 +11,7 @@
   skeletonize objects in a labels matrix.
 * Binary features (BRIEF, BRISK, FREAK)
 * [STAR features](http://pr.willowgarage.com/wiki/Star_Detector>)
-* [Blurring kernel estimation](https://groups.google.com/forum/?fromgroups#!searchin/scikit-image/challenge/scikit-image/phSilruONQE/D-L_3GmL_QAJ)
+* [Blurring kernel estimation](https://groups.google.com/forum/?fromgroups#!searchin/scikit-image/challenge/scikit-image/phSilruONQE/D-L_3GmL_QAJ); also see [this paper](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
 
 
 ## Drawing (directly on an ndarray)
