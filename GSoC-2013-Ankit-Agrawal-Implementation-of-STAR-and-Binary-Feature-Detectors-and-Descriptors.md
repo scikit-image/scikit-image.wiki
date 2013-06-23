@@ -1,4 +1,3 @@
-
 ## Contact and Username info:
 Name : Ankit Agrawal  
 Email : aaaagrawal@iitb.ac.in  
@@ -51,23 +50,21 @@ I don't have any other commitment during summer hence I will work the normal 40 
 
 ### Implementation Timeline :
 
-I have allotted relatively more time for the first task as compared to the others as I feel that I would have gained more familiarity and fluency with the implementation framework after implementing BRIEF descriptor in the first three weeks.
-
 #### Community Bonding period (27th May - 16th June):
 
 * Reading the papers in the reference section more thoroughly.
 * Discussing implementation details with mentors and the community.
 * Start working on implementing BRIEF descriptor to get a head-start.
 
-#### Week 1, 2 and 3 (17th June - 7th July):
+#### Week 1, 2 (17th June - 30th June):
 
-* Implementing the BRIEF Descriptor and Matcher[1] in the first two weeks.
+* Implementing the BRIEF Descriptor and Matcher[1] in the first week.
    * Image Smoothing
    * Sampling Binary tests
    * Hamming Distance based Matching  
-* Improving the implementation, adding tests and documentation in the third week.
+* Improving the implementation, adding tests and documentation in the second week.
 
-#### Week 4, 5 and 6 (8th July - 28th July):
+#### Week 3, 4 and 5 (1st July - 21st July):
 
 * Adding the STAR feature detector[2] in the first two weeks.
    * Difference of Boxes
@@ -75,7 +72,7 @@ I have allotted relatively more time for the first task as compared to the other
    * Non Maximal Suppression
 * Third week for improving the implementation, adding tests and documentation.
 
-#### Midterm Evaluation (29th July - 2nd Aug):
+#### Midterm Evaluation (22nd July - 2nd Aug):
 * Buffer period to finish off any previous incomplete work
 * Code Optimization
 * Adding Examples  
