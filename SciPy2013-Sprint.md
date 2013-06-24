@@ -5,7 +5,7 @@ industrial applications, and teaching.  In this sprint,
 we'll focus on:
 
 - Porting to Python 3 without ``2to3`` (also see [this PR](https://github.com/scikit-image/scikit-image/pull/538#issuecomment-17140608)).
-- Reviewing outstanding pull requests
+- Reviewing outstanding pull requests (See [PR page](https://github.com/scikit-image/scikit-image/pulls))
 - Adding fixes to outstanding issues
     - [Add CIELUV color conversion](https://github.com/scikit-image/scikit-image/issues/548)
     - [Allow ``imsave`` to save file handle](https://github.com/scikit-image/scikit-image/issues/533)
