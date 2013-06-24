@@ -14,5 +14,10 @@ we'll focus on:
     - [Fix return value of ``corner_foerstner``](https://github.com/scikit-image/scikit-image/issues/465)
 - Refactoring the I/O plugin infrastructure (also see [this thread](https://groups.google.com/d/msg/scikit-image/M0JvD7zzy08/lrF1KaQqePIJ)).
 - Updating the user guide and adding more examples
+    - The user guide needs more topic and goal-specific tutorials targeted to people new to image processing
+    - If you find any [functions](http://scikit-image.org/docs/dev/api/api.html) or
+      [gallery examples](http://scikit-image.org/docs/dev/auto_examples/) confusing or
+      lacking in details, we'll help you improve the documentation and examples so that
+      everyone benefits.
 
 ...or simply bring your idea along and we'll help you implement it!
