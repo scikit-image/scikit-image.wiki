@@ -8,7 +8,7 @@ we'll focus on:
 - Reviewing outstanding pull requests (See [PR page](https://github.com/scikit-image/scikit-image/pulls))
 - Adding fixes to outstanding issues
     - [Add CIELUV color conversion](https://github.com/scikit-image/scikit-image/issues/548)
-    - [Allow ``imsave`` to save file handle](https://github.com/scikit-image/scikit-image/issues/533)
+    - [Allow ``imsave`` to save file handle](https://github.com/scikit-image/scikit-image/issues/533) PR [613](https://github.com/scikit-image/scikit-image/pull/613) submitted.
     - ~~[Fix gaps in ellipse drawing](https://github.com/scikit-image/scikit-image/issues/481)~~
     - [Fix dtype compatibility of rank filters](https://github.com/scikit-image/scikit-image/issues/466)
     - [Fix return value of ``corner_foerstner``](https://github.com/scikit-image/scikit-image/issues/465)
