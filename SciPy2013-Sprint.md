@@ -9,7 +9,7 @@ we'll focus on:
 - Adding fixes to outstanding issues
     - [Add CIELUV color conversion](https://github.com/scikit-image/scikit-image/issues/548)
     - [Allow ``imsave`` to save file handle](https://github.com/scikit-image/scikit-image/issues/533)
-    - [Fix gaps in ellipse drawing](https://github.com/scikit-image/scikit-image/issues/481)
+    - ~~[Fix gaps in ellipse drawing](https://github.com/scikit-image/scikit-image/issues/481)~~
     - [Fix dtype compatibility of rank filters](https://github.com/scikit-image/scikit-image/issues/466)
     - [Fix return value of ``corner_foerstner``](https://github.com/scikit-image/scikit-image/issues/465)
 - Refactoring the I/O plugin infrastructure (also see [this thread](https://groups.google.com/d/msg/scikit-image/M0JvD7zzy08/lrF1KaQqePIJ)).
