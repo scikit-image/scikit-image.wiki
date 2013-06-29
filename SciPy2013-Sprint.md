@@ -13,6 +13,7 @@ we'll focus on:
     - [Fix dtype compatibility of rank filters](https://github.com/scikit-image/scikit-image/issues/466)
     - [Fix return value of ``corner_foerstner``](https://github.com/scikit-image/scikit-image/issues/465)
 - Refactoring the I/O plugin infrastructure (also see [this thread](https://groups.google.com/d/msg/scikit-image/M0JvD7zzy08/lrF1KaQqePIJ)).
+- Adding IPython notebook generation to the gallery
 - Updating the user guide and adding more examples
     - The user guide needs more topic and goal-specific tutorials targeted to people new to image processing
     - If you find any [functions](http://scikit-image.org/docs/dev/api/api.html) or
