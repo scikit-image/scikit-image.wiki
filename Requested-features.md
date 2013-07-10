@@ -1,6 +1,6 @@
 ## Implement Algorithms
 
-* Graph cut segmentation
+* Graph cut segmentation (gsoc project).
 * [Image colorization](http://www.cs.huji.ac.il/~yweiss/Colorization/).
 * Fast 2D convex hull (consider using CellProfiler version).
   [Algorithm overview](http://www.tcs.fudan.edu.cn/rudolf/Courses/Algorithms/Alg_cs_07w/Webprojects/Zhaobo_hull/index.html#section26>).
@@ -9,14 +9,14 @@
 * Convex hulls of objects in a labels matrix (simply adapt current convex hull 
   image code--this one's low hanging fruit).  Generalise this solution to also
   skeletonize objects in a labels matrix.
-* Binary features (BRIEF, BRISK, FREAK)
-* [STAR features](http://pr.willowgarage.com/wiki/Star_Detector>)
+* Binary features (BRIEF, BRISK, FREAK) (gsoc project).
+* [STAR features](http://pr.willowgarage.com/wiki/Star_Detector>) (gsoc project).
 * [Blurring kernel estimation](https://groups.google.com/forum/?fromgroups#!searchin/scikit-image/challenge/scikit-image/phSilruONQE/D-L_3GmL_QAJ); also see [this paper](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
 
 
 ## Drawing (directly on an ndarray)
 
-* Wu's algorithm for circles
+* Wu's algorithm for circles (PR submitted)
 * Text rendering
 * Add anti-aliasing
 
@@ -30,10 +30,40 @@ or tests.
    * 2D image warping via thin-plate splines [ask Zach Pincus]
 
 
+## Rework linear filters
+
+* Should take kernel or function for parameter (currently only takes function)
+* Kernel shape should be specifiable (currently defaults to image shape)
+* Fast, SSE2 convolution (see prototype in pull requests) [let's see where LLVM + GPU frameworks go]
+
+## io
+
+* Add `imread_collection` to all `imread` backends
+* Better video loading (gst framework is currently broken)
+* Update `qt_plugin.py` and other plugins to view collections.
+* Rewrite GTK backend using GObject Introspection for Py3K compatibility.
+* Add DICOM plugin for [GDCM](http://sourceforge.net/apps/mediawiki/gdcm>).
+
+## viewer
+
+* Using the visualization tools, add an FFT-domain image editor
+* Add fuzzy selectors
+
+## docs
+
+* Add examples to the gallery
+* Write topics for the [user guide](http://skimage.org/docs/dev/user_guide.html).
+* Integrate BiBTeX plugin into Sphinx build
+* Export examples as IPython notebooks (in progress, scipy2013)
+
+## Build and testing
+
+* Update Travis CI to also test examples in docs
+
 ## Merge code provided by [CellProfiler](http://www.cellprofiler.org) team
 
-* Roberts filter - convolution with diagonal and anti-diagonal
-  kernels to detect edges
+* ~~Roberts filter - convolution with diagonal and anti-diagonal
+  kernels to detect edges~~
 * Minimum enclosing circles of objects in a labels matrix
 * spur removal, thinning, thickening, and other morphological operations on
   binary images, framework for creating arbitrary morphological operations
@@ -67,35 +97,3 @@ BSD license ([BSD license announcement](http://skimage.org/docs/dev/cell_profile
 
 Thanks to Lee Kamentsky, Thouis Jones and Anne Carpenter and their colleagues
 who contributed.
-
-
-## Rework linear filters
-
-* Fast, SSE2 convolution (high priority) (see prototype in pull requests)
-* Should take kernel or function for parameter (currently only takes function)
-* Kernel shape should be specifiable (currently defaults to image shape)
-
-
-## io
-
-* Update `qt_plugin.py` and other plugins to view collections.
-* Rewrite GTK backend using GObject Introspection for Py3K compatibility.
-* Add DICOM plugin for [GDCM](http://sourceforge.net/apps/mediawiki/gdcm>).
-* Add `imread_collection` to all `imread` backends
-* Better video loading (move to plugin framework, add backends)
-
-
-## viewer
-
-* Using the visualization tools, add an FFT-domain image editor
-
-## docs
-
-* Export examples as IPython notebooks
-* Add examples to the gallery
-* Write topics for the [user guide](http://skimage.org/docs/dev/user_guide.html).
-* Integrate BiBTeX plugin into Sphinx build
-
-## Build and testing
-
-* Update Travis CI to also test examples in docs
