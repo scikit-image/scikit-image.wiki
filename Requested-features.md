@@ -1,5 +1,6 @@
 ## Implement Algorithms
 
+* [Face detection](https://groups.google.com/d/msg/scikit-image/Vx0hqtp9pyc/exKUsD_BEZUJ)
 * Graph cut segmentation (gsoc project).
 * [Image colorization](http://www.cs.huji.ac.il/~yweiss/Colorization/).
 * Fast 2D convex hull (consider using CellProfiler version).
