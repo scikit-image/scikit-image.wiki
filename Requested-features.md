@@ -7,11 +7,11 @@
   [Algorithm overview](http://www.tcs.fudan.edu.cn/rudolf/Courses/Algorithms/Alg_cs_07w/Webprojects/Zhaobo_hull/index.html#section26>).
   [One free implementation](http://cm.bell-labs.com/cm/cs/who/clarkson/2dch.c>).
   (Compare against current implementation.)
-* Convex hulls of objects in a labels matrix (simply adapt current convex hull 
+* ~~Convex hulls of objects in a labels matrix (simply adapt current convex hull 
   image code--this one's low hanging fruit).  Generalise this solution to also
-  skeletonize objects in a labels matrix.
-* Binary features (BRIEF, BRISK, FREAK) (gsoc project).
-* [STAR features](http://pr.willowgarage.com/wiki/Star_Detector>) (gsoc project).
+  skeletonize objects in a labels matrix.~~
+* ~~Binary features (BRIEF, BRISK, FREAK) (gsoc project).~~
+* ~~[STAR features](http://pr.willowgarage.com/wiki/Star_Detector>) (gsoc project).~~
 * [Blurring kernel estimation](https://groups.google.com/forum/?fromgroups#!searchin/scikit-image/challenge/scikit-image/phSilruONQE/D-L_3GmL_QAJ); also see [this paper](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
 * [Blob Detection](https://en.wikipedia.org/wiki/Blob_detection)
    * Laplacian of Gaussian(LoG)
@@ -22,9 +22,9 @@
 
 ## Drawing (directly on an ndarray)
 
-* Wu's algorithm for circles (PR submitted)
+* ~~Wu's algorithm for circles (PR submitted)~~
 * Text rendering
-* Add anti-aliasing
+* ~~Add anti-aliasing~~
 
 
 ## Adapt existing code for use
@@ -60,17 +60,17 @@ or tests.
 * Add examples to the gallery
 * Write topics for the [user guide](http://skimage.org/docs/dev/user_guide.html).
 * Integrate BiBTeX plugin into Sphinx build
-* Export examples as IPython notebooks (in progress, scipy2013)
+* Export examples as IPython notebooks
 
 ## Build and testing
 
-* Update Travis CI to also test examples in docs
+* ~~Update Travis CI to also test examples in docs~~
 
 ## Merge code provided by [CellProfiler](http://www.cellprofiler.org) team
 
 * ~~Roberts filter - convolution with diagonal and anti-diagonal
   kernels to detect edges~~
-* Minimum enclosing circles of objects in a labels matrix
+* ~~Minimum enclosing circles of objects in a labels matrix~~ -- can be done using regionprops
 * spur removal, thinning, thickening, and other morphological operations on
   binary images, framework for creating arbitrary morphological operations
   using a 3x3 grid.
