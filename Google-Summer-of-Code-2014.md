@@ -16,9 +16,7 @@ PSF student guidelines: http://wiki.python.org/moin/SummerOfCode/Expectations
 
 An important part of the GSoC is to connect with the community, both so that we can get to know one another and so that we may gauge your programming skills before selection.  Pull requests provide an excellent opportunity to learn how the library fits together, so tackle [one of the issues](https://github.com/scikit-image/scikit-image/issues) or implement a [suggested feature](https://github.com/scikit-image/scikit-image/wiki/Requested-features).
 
-## Summer of code project ideas
-
-These are core ideas for new projects, but may need to be expanded to have the correct scope, level of challenge and significance of contribution to qualify.
+## Projects
 
 - Interactive gallery
 
