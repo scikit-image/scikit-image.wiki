@@ -8,5 +8,7 @@
   * Update active image for `skimage.viewer` tools when a new image is opened (the displayed image changes, but the image used for filter doesn't currently change)
   * Fix blitting behavior for `skimage.viewer`.
 * Improvements
-   * Add `int64` support to our `img_as_*` functions
-* There's also an old list of [[requested features]]
+  * Add `int64` support to our `img_as_*` functions
+* Features
+  * Add IPython widgets for replicating `skimage.viewer.canvastools`
+  * There's also an old list of [[requested features]]
