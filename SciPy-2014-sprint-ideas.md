@@ -9,6 +9,7 @@
   * Fix blitting behavior for `skimage.viewer`.
 * Improvements
   * Add `int64` support to our `img_as_*` functions
+  * Deprecate `filter` module and rename to `filters` or `filtering` (so we don't shadow the builtin `filter`)
 * Features
   * Add IPython widgets for replicating `skimage.viewer.canvastools`
   * Add flag to normalize gradients in Canny edge detector so that the threshold values don't need to be adjusted as you change `sigma`
