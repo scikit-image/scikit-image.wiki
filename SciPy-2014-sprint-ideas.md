@@ -6,7 +6,7 @@
   * Add default structuring elements to morphology operations, and fall back on `scipy.ndimage` when parameters don't fit our optimized functions based on rank filters (2D images, bitdepth<12).
 * Fixes
   * Fix watershed tie-breaking for boundaries ([Issue 803](https://github.com/scikit-image/scikit-image/issues/803))
-  * Update active image for `skimage.viewer` tools when a new image is opened (the displayed image changes, but the image used for filter doesn't currently change)
+  * Update active image for `skimage.viewer` tools when a new image is opened (the displayed image changes, but the image used for filter doesn't currently change) ([See mailing list](https://groups.google.com/forum/#!searchin/scikit-image/nadav$20lineprofile/scikit-image/cUCt32IGa5E/FEuvTsU4yCUJ))
   * Fix blitting behavior for `skimage.viewer`. ([PR #1030](https://github.com/scikit-image/scikit-image/pull/1030))
 * Improvements
   * Add `int64` support to our `img_as_*` functions
