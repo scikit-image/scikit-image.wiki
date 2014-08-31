@@ -12,6 +12,7 @@
 
   * #931 -- finish scanline polygon drawing
   * Add drawing of text onto an image (``skimage.draw``)
+  * Implement a better way of downsampling images (ask Stéfan)
   * Clean up growcut #736 
   * Clean up dynamic time warping #518 (improve API, test)
   * We have several PRs left from a GSoC for image inpainting, but we need someone to review and integrate those.
