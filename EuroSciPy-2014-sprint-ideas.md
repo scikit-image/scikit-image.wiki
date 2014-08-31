@@ -10,6 +10,7 @@
 * Improve the website layout!
 * Change all imports from absolute to relative imports
 * In Contributor Guidelines, fix broken link to numpy documentation standard
+* Link to examples gallery from docstrings (will have to add special rst syntax: ..gallery: ...)
 
 ### Features
 
