@@ -1,3 +1,5 @@
+## Priority
+
 * [List of open bugs](https://github.com/scikit-image/scikit-image/issues)
 * [List of pull requests](https://github.com/scikit-image/scikit-image/pulls) -- many of these need only one or two minor updates in order to be merged!
 * The user manual can be vastly improved (see also #1012, #1043, ).
@@ -6,7 +8,8 @@
 * Replace Lena with something more suitable.
 * Improve the website layout!
 
-* Features
+### Features
+
   * #931 -- finish scanline polygon drawing
   * Add drawing of text onto an image (``skimage.draw``)
   * Clean up growcut #736 
@@ -14,13 +17,13 @@
   * We have several PRs left from a GSoC for image inpainting, but we need someone to review and integrate those.
   * Add IPython widgets for replicating `skimage.viewer.canvastools`
 
-Potentially left over from SciPy 2014 (US):
+## Potentially left over from SciPy 2014 (US):
 
   * Add flag to normalize gradients in Canny edge detector so that the threshold values don't need to be adjusted as you change `sigma`
   * There's also an old list of [[requested features]]
   * Improve 3D support
 
-* Clean-up
+## Clean-up
   * Move and deprecate functions
     * `canny` from `filter` to `feature`
     * `threshold_*` from `filter` to `exposure`
