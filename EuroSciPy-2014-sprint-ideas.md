@@ -9,6 +9,7 @@
 * Replace Lena with something more suitable.
 * Improve the website layout!
 * Change all imports from absolute to relative imports
+* In Contributor Guidelines, fix broken link to numpy documentation standard
 
 ### Features
 
