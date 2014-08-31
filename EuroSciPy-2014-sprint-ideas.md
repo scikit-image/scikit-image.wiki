@@ -3,6 +3,7 @@
 * [List of open bugs](https://github.com/scikit-image/scikit-image/issues)
 * [List of pull requests](https://github.com/scikit-image/scikit-image/pulls) -- many of these need only one or two minor updates in order to be merged!
 * The user manual can be vastly improved (see also #1012, #1043, ).
+* Add examples in docstrings (many functions are currently lacking examples in their docstrings)
 * The scikit-image logo doesn't currently have high contrast for color blind people.  Find a color blind
   simulator and adjust the logo colors, or make an abstracted design.
 * Replace Lena with something more suitable.
