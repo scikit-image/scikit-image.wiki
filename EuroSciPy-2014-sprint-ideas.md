@@ -1,3 +1,25 @@
+* [List of open bugs](https://github.com/scikit-image/scikit-image/issues)
+* [List of pull requests](https://github.com/scikit-image/scikit-image/pulls) -- many of these need only one or two minor updates in order to be merged!
+* The user manual can be vastly improved (see also #1012, #1043, ).
+* The scikit-image logo doesn't currently have high contrast for color blind people.  Find a color blind
+  simulator and adjust the logo colors, or make an abstracted design.
+* Replace Lena with something more suitable.
+* Improve the website layout!
+
+* Features
+  * #931 -- finish scanline polygon drawing
+  * Add drawing of text onto an image (``skimage.draw``)
+  * Clean up growcut #736 
+  * Clean up dynamic time warping #518 (improve API, test)
+  * We have several PRs left from a GSoC for image inpainting, but we need someone to review and integrate those.
+  * Add IPython widgets for replicating `skimage.viewer.canvastools`
+
+Potentially left over from SciPy 2014 (US):
+
+  * Add flag to normalize gradients in Canny edge detector so that the threshold values don't need to be adjusted as you change `sigma`
+  * There's also an old list of [[requested features]]
+  * Improve 3D support
+
 * Clean-up
   * Move and deprecate functions
     * `canny` from `filter` to `feature`
@@ -13,8 +35,3 @@
   * Deprecate `filter` module and rename to `filters` or `filtering` (so we don't shadow the builtin `filter`)
   * Distribute `tifffile.py` with scikit-image and make it the default for TIFF files
   * Other IO improvements, such as reordering plugin preferences, issuing warnings when certain plugins are used that rescale the image to float, etc.
-* Features
-  * Add IPython widgets for replicating `skimage.viewer.canvastools`
-  * Add flag to normalize gradients in Canny edge detector so that the threshold values don't need to be adjusted as you change `sigma`
-  * There's also an old list of [[requested features]]
-  * Improve 3D support (a few attendees requested this and expressed interest in helping with that)
