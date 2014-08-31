@@ -8,6 +8,7 @@
   simulator and adjust the logo colors, or make an abstracted design.
 * Replace Lena with something more suitable.
 * Improve the website layout!
+* Change all imports from absolute to relative imports
 
 ### Features
 
