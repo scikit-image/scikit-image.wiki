@@ -6,7 +6,6 @@
 * Add examples in docstrings (many functions are currently lacking examples in their docstrings)
 * The scikit-image logo doesn't currently have high contrast for color blind people.  Find a color blind
   simulator and adjust the logo colors, or make an abstracted design.
-* Replace Lena with something more suitable.
 * Improve the website layout!
 * Change all imports from absolute to relative imports
 * In Contributor Guidelines, fix broken link to numpy documentation standard
