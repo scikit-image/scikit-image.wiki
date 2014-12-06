@@ -1,5 +1,6 @@
 ## Implement Algorithms
 
+* Full implementation of [dynamic time warping](http://www.jstatsoft.org/v31/i07/) [also see [R package](http://dtw.r-forge.r-project.org/)]
 * [Face detection](https://groups.google.com/d/msg/scikit-image/Vx0hqtp9pyc/exKUsD_BEZUJ)
 * Graph cut segmentation (gsoc project).
 * [Image colorization](http://www.cs.huji.ac.il/~yweiss/Colorization/).
