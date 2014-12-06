@@ -53,8 +53,9 @@ or tests.
 
 ## viewer
 
+* Improve the paint tool to be smooth
 * Using the visualization tools, add an FFT-domain image editor
-* Add fuzzy selectors
+* Add fuzzy and lasso selectors
 
 ## docs
 
