@@ -24,7 +24,7 @@
 ## Drawing (directly on an ndarray)
 
 * ~~Wu's algorithm for circles (PR submitted)~~
-* Text rendering
+* Text rendering [using matplotlib](https://gist.github.com/pelson/bf7cd805ea2d3eabc6a4) [another example](https://gist.github.com/neothemachine/ec1d11172d4edf8221af); all drawing primitives can be done via matplotlib, now that it is a dependency
 * ~~Add anti-aliasing~~
 
 
