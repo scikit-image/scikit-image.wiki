@@ -13,5 +13,6 @@ You can also take a look at the list of open pull requests https://github.com/sc
 Improving the documentation (docstrings, examples for the gallery, user guide) is also a great way to contribute.
 
 For guidelines on how to contribute to scikit-image, please read http://scikit-image.org/docs/0.10.x/contribute.html
+
 Looking forward to working with you at the sprint!
 ![](https://octodex.github.com/images/baracktocat.jpg)
