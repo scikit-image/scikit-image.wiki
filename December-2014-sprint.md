@@ -14,7 +14,7 @@ Improving the documentation (docstrings, examples for the gallery, user guide) i
 
 For guidelines on how to contribute to scikit-image, please read http://scikit-image.org/docs/0.10.x/contribute.html
 
-We [hang out on Gitter](https://gitter.im/scikit-image/scikit-image)!
+We [hang out on Gitter](https://gitter.im/scikit-image/scikit-image).
 
 Looking forward to working with you at the sprint!
 ![](https://octodex.github.com/images/baracktocat.jpg)
