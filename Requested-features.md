@@ -1,5 +1,6 @@
 ## Implement Algorithms
 
+* [COSFIRE](http://bmia.bmt.tue.nl/Education/Courses/FEV/course/pdf/pami2013cosfire.pdf)
 * Full implementation of [dynamic time warping](http://www.jstatsoft.org/v31/i07/) [also see [R package](http://dtw.r-forge.r-project.org/)]
 * [Face detection](https://groups.google.com/d/msg/scikit-image/Vx0hqtp9pyc/exKUsD_BEZUJ)
 * Graph cut segmentation (gsoc project).
@@ -15,9 +16,9 @@
 * ~~[STAR features](http://pr.willowgarage.com/wiki/Star_Detector>) (gsoc project).~~
 * [Blurring kernel estimation](https://groups.google.com/forum/?fromgroups#!searchin/scikit-image/challenge/scikit-image/phSilruONQE/D-L_3GmL_QAJ); also see [this paper](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
 * [Blob Detection](https://en.wikipedia.org/wiki/Blob_detection)
-   * Laplacian of Gaussian(LoG)
-   * Difference of Gaussians(DoG)
-   * Determinant of Hessian
+   * ~~Laplacian of Gaussian(LoG)~~
+   * ~~Difference of Gaussians(DoG)~~
+   * ~~Determinant of Hessian~~
    * Hessian Laplace
    * Maximally stable extremum regions(MSER)
 
