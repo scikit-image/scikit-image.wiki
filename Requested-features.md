@@ -1,6 +1,6 @@
 ## Implement Algorithms
 
-* [COSFIRE](http://bmia.bmt.tue.nl/Education/Courses/FEV/course/pdf/pami2013cosfire.pdf)
+* [COSFIRE](http://www.cs.rug.nl/~george/articles/PAMI2013.pdf) [see also [George Azzopardi's publications](http://www.cs.rug.nl/~george/research-activities/)]
 * Full implementation of [dynamic time warping](http://www.jstatsoft.org/v31/i07/) [also see [R package](http://dtw.r-forge.r-project.org/)]
 * [Face detection](https://groups.google.com/d/msg/scikit-image/Vx0hqtp9pyc/exKUsD_BEZUJ)
 * Graph cut segmentation (gsoc project).
