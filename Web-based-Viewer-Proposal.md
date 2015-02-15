@@ -12,5 +12,5 @@ Enhancements
 
 Open Questions
 --------------
-- Should the viewer use an MVC framework?
-- Library for "standard" widgets? For example, [jQuery UI](http://jqueryui.com/demos/)?
+- Should the viewer use an MVC framework? - yes, Tornado - see [matplotlib](https://github.com/matplotlib/matplotlib/blob/master/lib/matplotlib/backends/backend_webagg.py#L120)
+- Library for "standard" widgets? For example, [jQuery UI](http://jqueryui.com/demos/)? - jquery.dform uses jQuery UI, but allows you to specify the form using JSON, which means we can dynamically create the content from Python.
