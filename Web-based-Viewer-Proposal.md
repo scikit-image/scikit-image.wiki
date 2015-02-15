@@ -1,12 +1,12 @@
 Proposal
 --------
-Use Matplotlib as the figure and the webagg backend as inspiration.
-Use New Matplotlib-based [canvas widgets](https://gist.github.com/blink1073/6e1c46bc77a7a201a4ae).
-Use Tornado and Websockets - modeled after [webagg](https://github.com/matplotlib/matplotlib/blob/master/lib/matplotlib/backends/backend_webagg.py).
-Use [jquery.dform](https://github.com/daffl/jquery.dform) (MIT License) to create the form as described [here](https://github.com/matplotlib/matplotlib/issues/4011#issuecomment-70511516).
+- Use Matplotlib as the figure and the webagg backend as inspiration.
+- Use New Matplotlib-based [canvas widgets](https://gist.github.com/blink1073/6e1c46bc77a7a201a4ae).
+- Use Tornado and Websockets - modeled after [webagg](https://github.com/matplotlib/matplotlib/blob/master/lib/matplotlib/backends/backend_webagg.py).
+- Use [jquery.dform](https://github.com/daffl/jquery.dform) (MIT License) to create the form as described [here](https://github.com/matplotlib/matplotlib/issues/4011#issuecomment-70511516).
 
 Enhancements
 ------------
-Use `onchange` and `oninput` jQuery events to add interactivity.
-Add IPython support using `nbagg` as example. 
+- Use `onchange` and `oninput` jQuery events to add interactivity.
+- Add IPython support using `nbagg` as example. 
 
