@@ -10,3 +10,7 @@ Enhancements
 - Use `onchange` and `oninput` jQuery events to add interactivity.
 - Add IPython support using `nbagg` as example. 
 
+Open Questions
+--------------
+- Should the viewer use an MVC framework?
+- Library for "standard" widgets? For example, [jQuery UI](http://jqueryui.com/demos/)?
