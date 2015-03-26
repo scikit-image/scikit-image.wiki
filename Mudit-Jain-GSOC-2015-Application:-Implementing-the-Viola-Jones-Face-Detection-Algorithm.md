@@ -108,7 +108,8 @@ Thus you will be able to finally detect all the faces in the image.
 
 This program can then be extended to include additional functionality of detecting parts like the nose, mouth, eyes and so on. 
 
-###Future Work: Future work would be generalizing the process for object detection and generating various cascaded classifiers for other object types. 
+### Future Work: 
+Future work would be generalizing the process for object detection and generating various cascaded classifiers for other object types. 
 
 ### Timeline:
 
