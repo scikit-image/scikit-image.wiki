@@ -106,30 +106,31 @@ Once the first pass is completed both the size of the sub-window and the step si
 
 Thus you will be able to finally detect all the faces in the image. 
 
-This program can then be extended to include additional functionalities of detecting parts like the nose, mouth, eyes and so on. 
+This program can then be extended to include additional functionality of detecting parts like the nose, mouth, eyes and so on. 
 
 ###Future Work: Future work would be generalizing the process for object detection and generating various cascaded classifiers for other object types. 
 
 ### Timeline:
 
-1. **Week 1(May 25th to June 1st):**compute all the haar features including the extended haar features using the concept of integral image.
+* **Week 1(May 25th to June 1st):** Compute all the haar features including the extended haar features using the concept of integral image.
 
-1. **Week 2(June 1st to June 8th):** Devise the initial framework of having the image as an input, computing the integral image and implementing a moving window of 24*24 pixels
+* **Week 2(June 1st to June 8th):** Devise the initial framework of having the image as an input, computing the integral image and implementing a moving window of 24*24 pixels
 
-1. **Week 3 & 4 (June 8th to June 22th):** Understanding the XML structure .Cascaded Classifiers will then be trained over a given dataset to find the classifier thresholds, coefficients of weak classifiers for every stage. However, we will be using the already existing set of cascaded classifiers that can be found from the XML file mentioned before. This will thus generate the xml data that is required.
-Extracting various values that will be required in the further implementation of the algorithm like the threshold values of the strong and weak classifiers and information regarding various stages. XML parsing, selecting one of the APIs after discussion with mentor
+* **Week 3 & 4 (June 8th to June 22th):** Understanding the XML structure .Cascaded Classifiers will then be trained over a given data set to find the classifier thresholds, coefficients of weak classifiers for every stage. However, we will be using the already existing set of cascaded classifiers that can be found from the XML file mentioned before. This will thus generate the XML data that is required.
 
-1. **Week 5(June 22nd to June 29th):**	Implementing the Cascade classifier function that uses the extracted data from the xml file to reject or accept a window. 
+    Extracting various values that will be required in the further implementation of the algorithm like the threshold values of the strong and weak classifiers and information regarding various stages. XML parsing, selecting one of the APIs after discussion with mentor
 
-1. **Week 6(June 29th to July 6th):**	Combining all the discretely defined functions so as to implement the Face detection. Also implement the functionality of scale factor in the moving window. The final output will have the co-ordinates of the box that contains the face.
+* **Week 5(June 22nd to June 29th):**	Implementing the Cascade classifier function that uses the extracted data from the xml file to reject or accept a window. 
 
-1. **Week 7 & 8(July 6th to July 27th ) :** Implementing the above given method to derive specific objects like upper body, full body, eyes, left and the right eye, lower body from the xml files that were present in the link mentioned before.
+* **Week 6(June 29th to July 6th):**	Combining all the discretely defined functions so as to implement the Face detection. Also implement the functionality of scale factor in the moving window. The final output will have the co-ordinates of the box that contains the face.
 
-1. **Week 9 (July 27th to August 3rd):**Optimizing the previous code by finding performance bottlenecks with cProfile (with the visualization tool such as SnakeViz) and rewriting the portions in C.
+* **Week 7 & 8(July 6th to July 27th ) :** Implementing the above given method to derive specific objects like upper body, full body, eyes, left and the right eye, lower body from the xml files that were present in the link mentioned before.
 
-1. **Week 10(August 3rd to August 17th):**This week is a buffer week in-case the deadlines are not met. Will everything works out, Documentation will be completed, tests will be added and further functionality can be discussed.
+* **Week 9 (July 27th to August 3rd):**Optimizing the previous code by finding performance bottlenecks with cProfile (with the visualization tool such as SnakeViz) and rewriting the portions in C.
 
-1.** Week 11(August 17th to August 25th):**Review the entire process. Finish the documentation for the entire project. Add tests. Fix potential bugs.
+* **Week 10(August 3rd to August 17th):**This week is a buffer week in-case the deadlines are not met. Will everything works out, Documentation will be completed, tests will be added and further functionality can be discussed.
+
+* **Week 11(August 17th to August 25th):**Review the entire process. Finish the documentation for the entire project. Add tests. Fix potential bugs.
 
 
 Resources that I have read through for the proposal:
@@ -154,5 +155,4 @@ https://github.com/wkerzendorf/tardis/pull/11
 
 ### Eigen eyes project: 
 https://github.com/spark1729/srujana_ml/blob/master/Eigeneyes.py
-
 
