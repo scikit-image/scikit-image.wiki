@@ -30,7 +30,7 @@ The idea for Face Detection is extremely interesting and I would like to work on
 ### Project Proposal Information
 
 ### Proposal Title: 
-Implementing Viola Jones Face detection Algorithm
+ Face detection 
 
 ### Proposal Abstract: 
 Face Detection using haar features in accordance with the following paper:
@@ -187,17 +187,17 @@ Review the entire process. Finish the documentation for the entire project. Add 
 
 ### Resources that I have read through for the proposal:
 
-1.Voila Jones Paper : http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf
+1. Voila Jones Paper : http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf
 
-2.Implementation of Voila Jones : http://etd.dtu.dk/thesis/223656/ep08_93.pdf
+1. Implementation of Voila Jones : http://etd.dtu.dk/thesis/223656/ep08_93.pdf
 
-3.Wiki : http://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework
+1. Wiki : http://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework
 
-4. Implementation of classifier training :  http://note.sonots.com/SciSoftware/haartraining.html
+1. Implementation of classifier training :  http://note.sonots.com/SciSoftware/haartraining.html
 
-5. Terms related to classifier training. http://www.computer-vision-software.com/blog/2009/11/faq-opencv-haartraining/
+1. Terms related to classifier training. http://www.computer-vision-software.com/blog/2009/11/faq-opencv-haartraining/
 
-6. XML Parsing: http://www.tutorialspoint.com/python/python_xml_processing.htm
+1. XML Parsing: http://www.tutorialspoint.com/python/python_xml_processing.htm
 
 
 
