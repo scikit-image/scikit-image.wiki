@@ -3,10 +3,29 @@
 ### Personal Information: 
 
 ### Background: 
-I’m currently a 3rd year undergraduate student at Birla Institute of Technology & Sciences, India. I am very interested in the field of Computer Vision and Image Processing. This semester I’m pursuing a project in collaboration with MIT Media Labs which involves computer vision and image processing. Further details regarding the project can be found in the CV link that I have provided below: 
-https://www.dropbox.com/home?preview=Mudit_resume.pdf
-I was introduced to the concept of open source programming by my friend and ever since I haven’t looked back.  It not only is a good way to collaborate and share, but on a personal level it improves your understanding of a lot of topics. I have been using scikit-image for implementation of various techniques for my projects and would like to contribute to the library. 
+I’m currently a 3rd year undergraduate student at Birla Institute of Technology & Science, India. I am highly interested in the field of Computer Vision and Image Processing. I have attached my resume for your kind consideration.
 
+https://www.dropbox.com/home?preview=Mudit_resume.pdf
+
+I am proficient with Python and C. I have worked on a good number of projects in the two languages. Some of the projects that I would like to mention are as follows :
+
+1. During my internship at Srujana Innovation Center, I have implemented principal component analysis to generate and sort the Eigen Images of a given data set. Implementation was done in python using numpy and scipy libraries for matrix computations.
+
+ https://github.com/spark1729/srujana_ml/blob/master/Eigeneyes.py
+
+2 .I have implemented the 1553 Military grade communication protocol during my internship at the Defence Research and Development Organisation,India.
+
+This semester I'm working in collaboration with a graduate student at MIT Media Labs for the generation of a reconstructed surface of the eye. Further details are given in my resume.
+
+I have been using git for quite some time and am comfortable with it. My interest in image processing naturally drew me towards this library. Initially, it was for implementation of various algorithms in specific applications for my project but now I am keen on contributing to the library for the long run.
+
+Ever since I was introduced to the world of open source programming by a friend, I haven’t looked back.  Not only is it a good way to collaborate and share but it also  improves understanding of various topics, on a personal level. I have been using scikit-image for the implementation of various techniques for my projects and am keen to contribute to the library.
+
+In addition to the above given topics, my interests lie in the fields of psychology, reading and watching TV series
+
+### Commitment  : 
+This is to inform you that I have no other commitments during the summer and would be excited to contribute to the scikit-image library, given the opportunity.
+The idea for Face Detection is extremely interesting and I would like to work on the same as a GSOC'15 project under the scikit-image mentoring organisation.
 
 ### Project Proposal Information
 
@@ -90,12 +109,20 @@ Once we have those values we can then implement a function that will have window
 In the above function, another function will be called that will evaluate haar features in the sub-window.
 This function will use the cascade classifier data that we derived from the xml file to reject or accept a particular window. As mentioned in the theory, a window will be accepted as containing a face only when it satisfies all the stages
 
- 
 
 
 ![](http://i.imgur.com/d9pm1xb.png?1)
 
 
+
+### Data set preparation :
+For training we will be require data sets of positive(face)/negative images(background). The data set will be finalized upon discussion with the mentors. The positive images have to be cropped and a positive description file has to be made. A program can be written to speed up the process of cropping and also generate the positive description file.Negative images will be collected which won't contain the objects of interest. 
+ 
+### Classifier Training : 
+
+Work on training the cascaded classifiers over a data set of images and certain constraints like minimum hit rate, maximum false alarm, number of stages to be trained and weight trimming in accordance to the link [4] in references. Generation of strong classifiers is not required and our entire focus will only be on training them.
+
+A performance evaluation of the generated XML Data will be done in comparison to the available XML Data.
 
 
 ## Resolution of the detector and the scale factor:
@@ -106,54 +133,88 @@ Once the first pass is completed both the size of the sub-window and the step si
 
 Thus you will be able to finally detect all the faces in the image. 
 
-This program can then be extended to include additional functionality of detecting parts like the nose, mouth, eyes and so on. 
-
-### Future Work: 
-Future work would be generalizing the process for object detection and generating various cascaded classifiers for other object types. 
-
 ### Timeline:
 
-* **Week 1(May 25th to June 1st):** Compute all the haar features including the extended haar features using the concept of integral image.
+**Community Bonding( April 27 - May 25 ) **
 
-* **Week 2(June 1st to June 8th):** Devise the initial framework of having the image as an input, computing the integral image and implementing a moving window of 24*24 pixels
+This time will be utilized to get more familiar with the Viola Jones Algorithm, thoroughly understanding the structure of the XML files to be generated, discussing with mentors regarding the implementation so that the project is not patent encumbered.
 
-* **Week 3 & 4 (June 8th to June 22th):** Understanding the XML structure .Cascaded Classifiers will then be trained over a given data set to find the classifier thresholds, coefficients of weak classifiers for every stage. However, we will be using the already existing set of cascaded classifiers that can be found from the XML file mentioned before. This will thus generate the XML data that is required.
+**Week 1 ( May 25 to May 31)**
 
-    Extracting various values that will be required in the further implementation of the algorithm like the threshold values of the strong and weak classifiers and information regarding various stages. XML parsing, selecting one of the APIs after discussion with mentor
+Writing a utility function that computes Haar features including the extended Haar features. To compute Haar features, the concept of integral image will be used so as to reduce the computation. "integral_image" function from skimage.transform will be used. Documentation and tests will be written for this function
 
-* **Week 5(June 22nd to June 29th):**	Implementing the Cascade classifier function that uses the extracted data from the xml file to reject or accept a window. 
+**Week 2 ( June 1 - June 7 ) **
 
-* **Week 6(June 29th to July 6th):**	Combining all the discretely defined functions so as to implement the Face detection. Also implement the functionality of scale factor in the moving window. The final output will have the co-ordinates of the box that contains the face.
+Implement the initial version of the method which will have an image and a window size as it's inputs, generates the integral image and has a window moving across the entire image, same as a mask in spatial filtering. Documentation and tests will be simultaneously added.
 
-* **Week 7 & 8(July 6th to July 27th ) :** Implementing the above given method to derive specific objects like upper body, full body, eyes, left and the right eye, lower body from the xml files that were present in the link mentioned before.
+**Week 3 & 4( June 8 - June 21 ) **
 
-* **Week 9 (July 27th to August 3rd):**Optimizing the previous code by finding performance bottlenecks with cProfile (with the visualization tool such as SnakeViz) and rewriting the portions in C.
+Another utility function will be implemented which will read information such as number of stages,maximum number of weak classifiers, leaf values , internal nodes, thresholding values for both strong and weak classifiers  from the XML Data and pass it to the Cascade Classifier.Implementation of XML Parsing using either SAX or DOM API will be discussed with the mentors and then executed.
 
-* **Week 10(August 3rd to August 17th):**This week is a buffer week in-case the deadlines are not met. Will everything works out, Documentation will be completed, tests will be added and further functionality can be discussed.
+The cascade classifier function will be implemented which will have the data from the XML file and the window location as the input. It will then compute the haar features, compare with the thresholding values and accordingly accept or reject a window.
 
-* **Week 11(August 17th to August 25th):**Review the entire process. Finish the documentation for the entire project. Add tests. Fix potential bugs.
+**Week 5 & 6 ( June 22 - July 5 ) **
+
+The core function for face detection will be designed and implemented, which will link all the functions that have been implemented up till now. It also, will be added with a functionality of scale factor. The final output of this function will be the co-ordinates of the boxes encompassing the faces.
+
+Extensive tests will be written, documentation will be completed.
+
+**Week 7 ( July 6th - July 12 )**
+
+Data set preparation : For training we will be require data sets of positive(face)/negative images(background). The data set will be finalized upon discussion with the mentors. The positive images have to be cropped and a positive description file has to be made. A program can be written to speed up the process of cropping and also generate the positive description file.Negative images will be collected which won't contain the objects of interest. 
+
+**Week 8 ( July 13 - July 26 )**
+
+Work on training the cascaded classifiers over a data set of images and certain constraints like minimum hit rate, maximum false alarm, number of stages to be trained and weight trimming in accordance to the link [4] in references. Generation of strong classifiers is not required and our entire focus will only be on training them.
+
+A performance evaluation of the generated XML Data will be done in comparison to the available XML Data.
 
 
-Resources that I have read through for the proposal:
+**Week 10 ( July 27 - August 2 )**
 
-1. http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf\
-2. http://etd.dtu.dk/thesis/223656/ep08_93.pdf
-3. http://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework
+Optimizing the previous code by finding performance bottlenecks with cProfile (with the visualization tool such as SnakeViz) and rewriting the portions in C.
+
+A example for face detection will be added to the  to the gallery as mentioned in the contribution page for the library.
+
+**Week 11 ( August 3 - August 9 )**
+
+This week is a buffer week in-case the deadlines are not met. If everything works out, documentation will be worked upon, tests will be added and further functionality can be discussed.
+
+
+**Week 12 & Buffer ( August 10 - August 24 )** **Pencil's down deadline : **
+
+Review the entire process. Finish the documentation for the entire project. Add tests. Fix potential bugs.
+
+### Resources that I have read through for the proposal:
+
+1.Voila Jones Paper : http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf
+2.Implementation of Voila Jones : http://etd.dtu.dk/thesis/223656/ep08_93.pdf
+3.Wiki : http://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework
+4. Implementation of classifier training :  http://note.sonots.com/SciSoftware/haartraining.html
+5. Terms related to classifier training. http://www.computer-vision-software.com/blog/2009/11/faq-opencv-haartraining/
+6. XML Parsing: http://www.tutorialspoint.com/python/python_xml_processing.htm
 
 
 ### Link to a patch/code sample, preferably one you have submitted to your sub-org (*):
 
-https://github.com/scikit-image/scikit-image/pull/1444
+Presently two of my pull requests are under review : 
+One is regarding the  implementation of a median filter for float images.
 
 https://github.com/scikit-image/scikit-image/pull/1422
 
+The other one is regarding calculating haar features given the the location, size and type of the feature.
+
+This is one of the main utility functions required for the Face Detection Algorithm.
+
+https://github.com/scikit-image/scikit-image/pull/1444
+
+
 ### Links to additional information 
-In the TARDIS library: 
+### In the TARDIS library: 
 
 https://github.com/tardis-sn/tardis/pull/277
 
 https://github.com/wkerzendorf/tardis/pull/11
 
-### Eigen eyes project: 
-https://github.com/spark1729/srujana_ml/blob/master/Eigeneyes.py
-
+### Classification of Images using Various orders of Entropy : 
+I have been working alongside my professor on the topic of classification of images using various orders of entropy. I have been using MATLAB for the implementation purposes. 
