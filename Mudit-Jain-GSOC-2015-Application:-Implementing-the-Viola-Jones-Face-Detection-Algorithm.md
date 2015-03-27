@@ -135,7 +135,7 @@ Thus you will be able to finally detect all the faces in the image.
 
 ### Timeline:
 
-**Community Bonding( April 27 - May 25 ) **
+**Community Bonding( April 27 - May 25 )**
 
 This time will be utilized to get more familiar with the Viola Jones Algorithm, thoroughly understanding the structure of the XML files to be generated, discussing with mentors regarding the implementation so that the project is not patent encumbered.
 
@@ -143,17 +143,17 @@ This time will be utilized to get more familiar with the Viola Jones Algorithm, 
 
 Writing a utility function that computes Haar features including the extended Haar features. To compute Haar features, the concept of integral image will be used so as to reduce the computation. "integral_image" function from skimage.transform will be used. Documentation and tests will be written for this function
 
-**Week 2 ( June 1 - June 7 ) **
+**Week 2 ( June 1 - June 7 )**
 
 Implement the initial version of the method which will have an image and a window size as it's inputs, generates the integral image and has a window moving across the entire image, same as a mask in spatial filtering. Documentation and tests will be simultaneously added.
 
-**Week 3 & 4( June 8 - June 21 ) **
+**Week 3 & 4( June 8 - June 21 )**
 
 Another utility function will be implemented which will read information such as number of stages,maximum number of weak classifiers, leaf values , internal nodes, thresholding values for both strong and weak classifiers  from the XML Data and pass it to the Cascade Classifier.Implementation of XML Parsing using either SAX or DOM API will be discussed with the mentors and then executed.
 
 The cascade classifier function will be implemented which will have the data from the XML file and the window location as the input. It will then compute the haar features, compare with the thresholding values and accordingly accept or reject a window.
 
-**Week 5 & 6 ( June 22 - July 5 ) **
+**Week 5 & 6 ( June 22 - July 5 )**
 
 The core function for face detection will be designed and implemented, which will link all the functions that have been implemented up till now. It also, will be added with a functionality of scale factor. The final output of this function will be the co-ordinates of the boxes encompassing the faces.
 
@@ -188,11 +188,17 @@ Review the entire process. Finish the documentation for the entire project. Add 
 ### Resources that I have read through for the proposal:
 
 1.Voila Jones Paper : http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf
+
 2.Implementation of Voila Jones : http://etd.dtu.dk/thesis/223656/ep08_93.pdf
+
 3.Wiki : http://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework
+
 4. Implementation of classifier training :  http://note.sonots.com/SciSoftware/haartraining.html
+
 5. Terms related to classifier training. http://www.computer-vision-software.com/blog/2009/11/faq-opencv-haartraining/
+
 6. XML Parsing: http://www.tutorialspoint.com/python/python_xml_processing.htm
+
 
 
 ### Link to a patch/code sample, preferably one you have submitted to your sub-org (*):
