@@ -49,11 +49,7 @@ or tests.
 
 ## io
 
-* Add `imread_collection` to all `imread` backends
-* Better video loading (gst framework is currently broken)
 * Update `qt_plugin.py` and other plugins to view collections.
-* Rewrite GTK backend using GObject Introspection for Py3K compatibility.
-* Add DICOM plugin for [GDCM](http://sourceforge.net/apps/mediawiki/gdcm>).
 
 ## viewer
 
