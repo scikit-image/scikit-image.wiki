@@ -1,3 +1,4 @@
+```
 nosetests --with-timer --timer-top-n 20
 
 As of 661b8e60c0c820aefbf695320e0edb510e50a174
@@ -26,3 +27,4 @@ skimage.feature.tests.test_orb.test_keypoints_orb_desired_no_of_keypoints: 0.441
 Ran 1342 tests in 57.874s
 
 OK (SKIP=47)
+```
