@@ -14,8 +14,8 @@ As of 661b8e60c0c820aefbf695320e0edb510e50a174
 [ ] skimage.filters.rank.tests.test_rank.test_entropy: 2.2910s
 [X] skimage.io.tests.test_multi_image.TestMultiImage.test_concatenate: 2.1498s
 [X] skimage.feature.tests.test_censure.test_keypoints_censure_moon_image_star: 1.9726s
-[ ] skimage.transform.tests.test_radon_transform.test_radon_iradon('cubic', 'shepp-logan'): 1.6627s
-[ ] skimage.feature.tests.test_blob.test_blob_log: 1.4323s
+[-] skimage.transform.tests.test_radon_transform.test_radon_iradon('cubic', 'shepp-logan'): 1.6627s
+[X] skimage.feature.tests.test_blob.test_blob_log: 1.4323s
 [ ] skimage.filters.rank.tests.test_rank.test_compare_8bit_unsigned_vs_signed: 1.3723s
 [ ] skimage.filters.rank.tests.test_rank.test_compare_8bit_vs_16bit: 1.3387s
 [ ] skimage.segmentation.tests.test_random_walker.test_spacing_1: 1.2652s
