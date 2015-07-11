@@ -20,7 +20,7 @@ As of 661b8e60c0c820aefbf695320e0edb510e50a174
 [X] skimage.filters.rank.tests.test_rank.test_compare_8bit_vs_16bit: 1.3387s
 [ ] skimage.segmentation.tests.test_random_walker.test_spacing_1: 1.2652s
 [X] skimage.feature.tests.test_censure.test_keypoints_censure_moon_image_octagon: 1.1049s
-[X] skimage.transform.tests.test_radon_transform.test_iradon_sart: 1.0691s
+[looking] skimage.transform.tests.test_radon_transform.test_iradon_sart: 1.0691s
 [X] skimage.restoration.tests.test_denoise.test_nl_means_denoising_3d: 1.0381s
 [-] skimage.io.tests.test_pil.test_all_color: 0.8926s
 [ ] skimage.graph.tests.test_heap.test_heap: 0.7830s
