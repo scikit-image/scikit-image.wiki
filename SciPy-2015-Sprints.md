@@ -25,7 +25,7 @@ As of 661b8e60c0c820aefbf695320e0edb510e50a174
 [-] skimage.io.tests.test_pil.test_all_color: 0.8926s
 [ ] skimage.graph.tests.test_heap.test_heap: 0.7830s
 [ ] skimage.segmentation.tests.test_random_walker.test_multispectral_3d: 0.5528s
-[ ] skimage.morphology.tests.test_watershed.TestWatershed.test_watershed09: 0.5276s
+[X] skimage.morphology.tests.test_watershed.TestWatershed.test_watershed09: 0.5276s
 [ ] skimage.segmentation.tests.test_felzenszwalb.test_minsize: 0.5207s
 [ ] skimage.feature.tests.test_blob.test_blob_doh: 0.5067s
 [ ] skimage.feature.tests.test_orb.test_keypoints_orb_desired_no_of_keypoints: 0.4416s
