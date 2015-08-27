@@ -9,3 +9,8 @@ Pointers to start with
 - if you're not familiar with git, http://try.github.com is a great place to start
 - in order to get ideas for the sprint, take a look at the list of issues https://github.com/scikit-image/scikit-image/issues Some issues are low-hanging fruits that are easier to start with.
 - improving the documentation is always very welcome!
+
+We [hang out on Gitter](https://gitter.im/scikit-image/scikit-image).
+
+Looking forward to working with you at the sprint!
+![](https://octodex.github.com/images/baracktocat.jpg)
