@@ -1,0 +1,11 @@
+The sprint on scikit-image at Euroscipy 2015 will take place first on Friday 28th evening (starting from 6pm, Cambridge UK time), and Sunday 30th.
+
+On Friday, the location of the sprint will be Enthought's office, at the Broers building. 
+
+If you wish to participate to the sprint on site, please contact Juan or Emmanuelle during the conference. You can also add your name here.
+
+Pointers to start with
+- read http://scikit-image.org/docs/stable/contribute.html to know more about the contribution workflow
+- if you're not familiar with git, http://try.github.com is a great place to start
+- in order to get ideas for the sprint, take a look at the list of issues https://github.com/scikit-image/scikit-image/issues Some issues are low-hanging fruits that are easier to start with.
+- improving the documentation is always very welcome!
