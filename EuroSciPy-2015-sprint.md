@@ -1,6 +1,8 @@
-The sprint on scikit-image at Euroscipy 2015 will take place first on Friday 28th evening (starting from 6pm, Cambridge UK time), and Sunday 30th.
+The sprint on scikit-image at Euroscipy 2015 will take place first on 
+- Friday 28th evening (starting from 6pm, Cambridge UK time)
+- and on Sunday 30th.
 
-On Friday, the location of the sprint will be Enthought's office, at the Broers building. 
+The Sunday sprint will take place at the Hauser forum http://www.hauserforum.com/ and start at 10 am.
 
 If you wish to participate to the sprint on site, please contact Juan or Emmanuelle during the conference. You can also add your name here.
 
