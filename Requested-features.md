@@ -6,7 +6,9 @@
   - Brady, "A Fast Discrete Approximation Algorithm for the Radon Transform", SIAM J. Comput., 27(1), 2006
   - A fast digital Radon transform--An efficient means for evaluating the Hough transform WA Götz, HJ Druckmüller - Pattern Recognition, 1996
 * [Face detection](https://groups.google.com/d/msg/scikit-image/Vx0hqtp9pyc/exKUsD_BEZUJ)
-* Graph cut segmentation (gsoc project).
+  - Largely implemented: https://github.com/scikit-image/scikit-image/pull/1570
+* Graph cut segmentation
+  - Partially implemented as part of Region Adjacency Graph work
 * [Image colorization](http://www.cs.huji.ac.il/~yweiss/Colorization/).
 * Fast 2D convex hull (consider using CellProfiler version).
   [Algorithm overview](http://www.tcs.fudan.edu.cn/rudolf/Courses/Algorithms/Alg_cs_07w/Webprojects/Zhaobo_hull/index.html#section26>).
@@ -23,7 +25,7 @@
    * ~~Difference of Gaussians(DoG)~~
    * ~~Determinant of Hessian~~
    * Hessian Laplace
-   * Maximally stable extremum regions(MSER)
+   * Maximally stable extremum regions(MSER) [in progress by Vighnesh]
 
 ## Drawing (directly on an ndarray)
 
@@ -49,12 +51,12 @@ or tests.
 
 ## io
 
-* Update `qt_plugin.py` and other plugins to view collections.
+* Update `qt_plugin.py` and other plugins to view collections [initial version done for matplotlib, but can be much improved]
 
 ## viewer
 
 * Improve the paint tool to be smooth
-* Using the visualization tools, add an FFT-domain image editor
+* ~~Using the visualization tools, add an FFT-domain image editor~~ [done as external tool by Vighnesh]
 * Add fuzzy and lasso selectors
 
 ## docs
