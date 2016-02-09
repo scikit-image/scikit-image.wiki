@@ -2,7 +2,7 @@
 
 * Improve website (ask Stéfan for details)
 * Get interactive gallery running again
-* Add survey to website
+* Add survey to website (see e.g. https://getsitecontrol.com/)
 
 ## Implement Algorithms
 
