@@ -1,3 +1,9 @@
+## Administrative and web
+
+* Improve website (ask Stéfan for details)
+* Get interactive gallery running again
+* Add survey to website
+
 ## Implement Algorithms
 
 * [COSFIRE](http://www.cs.rug.nl/~george/articles/PAMI2013.pdf) [see also [George Azzopardi's publications](http://www.cs.rug.nl/~george/research-activities/)]
