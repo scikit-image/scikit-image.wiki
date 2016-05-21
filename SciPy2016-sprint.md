@@ -11,6 +11,7 @@ Start with the [contributor's guide](http://scikit-image.org/docs/stable/contrib
 ### New ideas
 
 - Continuous release system
+- Fully automated, piecewise affine image registration
 
 ### PRs for review
 
