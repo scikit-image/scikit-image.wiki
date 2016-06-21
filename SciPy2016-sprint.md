@@ -12,6 +12,7 @@ Start with the [contributor's guide](http://scikit-image.org/docs/stable/contrib
 
 - Continuous release system
 - Fully automated, piecewise affine image registration
+- Add 3D/nD support to skimage.transform.
 
 ### PRs for review
 
