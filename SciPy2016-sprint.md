@@ -22,7 +22,7 @@ Start with the [contributor's guide](http://scikit-image.org/docs/stable/contrib
 - https://github.com/scikit-image/scikit-image/pull/2141 (needs comments)
 - https://github.com/scikit-image/scikit-image/pull/1977 (needs review and comments)
 - https://github.com/scikit-image/scikit-image/pull/1974 (needs review)
-- 
+
 
 ### Important bugs to fix
 
