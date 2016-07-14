@@ -13,8 +13,16 @@ Start with the [contributor's guide](http://scikit-image.org/docs/stable/contrib
 - Continuous release system
 - Fully automated, piecewise affine image registration
 - Add 3D/nD support to skimage.transform.
+- Integrate wavelet based algorithms? PRs are opened. #1833
 
 ### PRs for review
+
+- https://github.com/scikit-image/scikit-image/pull/2098 (final review)
+- https://github.com/scikit-image/scikit-image/pull/2109 (final review)
+- https://github.com/scikit-image/scikit-image/pull/2141 (needs comments)
+- https://github.com/scikit-image/scikit-image/pull/1977 (needs review and comments)
+- https://github.com/scikit-image/scikit-image/pull/1974 (needs review)
+- 
 
 ### Important bugs to fix
 
