@@ -6,6 +6,7 @@
 
 ## Implement Algorithms
 
+* Unify [image registration](http://pyimreg.github.io/)
 * [COSFIRE](http://www.cs.rug.nl/~george/articles/PAMI2013.pdf) [see also [George Azzopardi's publications](http://www.cs.rug.nl/~george/research-activities/)]
 * Full implementation of [dynamic time warping](http://www.jstatsoft.org/v31/i07/) [also see [R package](http://dtw.r-forge.r-project.org/)--but don't study their GPL'd code]
 * [Fast Radon Transform](http://www.pnas.org/content/103/51/19249.full)
