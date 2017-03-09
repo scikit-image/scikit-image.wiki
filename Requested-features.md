@@ -6,6 +6,7 @@
 
 ## Implement Algorithms
 
+* Contour following as described in Suzuki, S. and Abe, K., "Topological Structural Analysis of Digitized Binary Images by Border Following". CVGIP 30 1, pp 32-46 (1985).
 * Unify [image registration](http://pyimreg.github.io/)
 * [COSFIRE](http://www.cs.rug.nl/~george/articles/PAMI2013.pdf) [see also [George Azzopardi's publications](http://www.cs.rug.nl/~george/research-activities/)]
 * Full implementation of [dynamic time warping](http://www.jstatsoft.org/v31/i07/) [also see [R package](http://dtw.r-forge.r-project.org/)--but don't study their GPL'd code]
