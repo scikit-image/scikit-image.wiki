@@ -1,12 +1,16 @@
-Welcome to the __scikit-image wiki__.
+Welcome to the scikit-image wiki.
+---------------------------------
+
+If you're __looking for something to work on__, please see our list of [[requested features]].
+
+For the reference and inspiration, here is a list of well-written Pull Requests:
 
 - [Model PRs](Model-PRs)
 
-- [Testing in 32-bit environment](https://github.com/scikit-image/scikit-image/wiki/Testing-in-32-bit-environment)
+In case of emergency:
 
-If you're looking for something to work on, please see our list of [[requested features]].
+- [Testing in 32-bit environment](https://github.com/scikit-image/scikit-image/wiki/Testing-in-32-bit-environment)
 
 ---
 
-Join us for the next sprint at [SciPy2016](SciPy2016 sprint)
-[[December 2014 sprint]]
+Join us for the next sprint at __TBA__.
