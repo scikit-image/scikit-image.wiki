@@ -1,1 +1,0 @@
-Add here a link to an example showing how you are using ``scikit-image`` (preferably an Ipython notebook, but a simple script with some comments is fine too).
