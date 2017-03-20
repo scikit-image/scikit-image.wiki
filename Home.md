@@ -1,6 +1,8 @@
-Welcome to the scikit-image wiki.
+Welcome to the __scikit-image wiki__.
 
 - [Model PRs](Model-PRs)
+
+- [Testing in 32-bit environment](https://github.com/scikit-image/scikit-image/wiki/Testing-in-32-bit-environment)
 
 If you're looking for something to work on, please see our list of [[requested features]].
 
