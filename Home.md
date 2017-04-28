@@ -13,7 +13,7 @@ In case of emergency:
 
 Planning for upcoming events:
 
-- [SciPy 2017 Tutorial Ideas](SciPy2017-Tutorial-Ideas)
+- [SciPy 2017 tutorial ideas](SciPy2017-Tutorial-Ideas)
 
 ---
 
