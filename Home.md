@@ -11,6 +11,10 @@ In case of emergency:
 
 - [Testing in 32-bit environment](https://github.com/scikit-image/scikit-image/wiki/Testing-in-32-bit-environment)
 
+Planning for upcoming events:
+
+- [SciPy 2017 Tutorial Ideas](SciPy2017-Tutorial-Ideas)
+
 ---
 
 Join us for the next sprint at __TBA__.
