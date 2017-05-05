@@ -3,13 +3,14 @@ Welcome to the scikit-image wiki.
 
 If you're __looking for something to work on__, please see our list of [[requested features]].
 
-For the reference and inspiration, here is a list of well-written Pull Requests:
+For the reference and inspiration, see the following:
 
-- [Model PRs](Model-PRs)
+- [List of well-written Pull Requests](Model-PRs)
+- [Bird's-eye view on the repository graph](https://veniversum.me/git-visualizer/?owner=scikit-image&repo=scikit-image)
 
 In case of emergency:
 
-- [Testing in 32-bit environment](https://github.com/scikit-image/scikit-image/wiki/Testing-in-32-bit-environment)
+- [OUTDATED(refactor to use pytest): Testing in 32-bit environment](https://github.com/scikit-image/scikit-image/wiki/Testing-in-32-bit-environment)
 
 Planning for upcoming events:
 
