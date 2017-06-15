@@ -1,5 +1,5 @@
-Welcome to the scikit-image wiki.
----------------------------------
+Welcome to the scikit-image wiki
+--------------------------------
 
 If you're __looking for something to work on__, please see our list of [[requested features]].
 
@@ -10,7 +10,7 @@ For the reference and inspiration, see the following:
 
 In case of emergency:
 
-- [OUTDATED(refactor to use pytest): Testing in 32-bit environment](https://github.com/scikit-image/scikit-image/wiki/Testing-in-32-bit-environment)
+- [Testing in 32-bit environment](https://github.com/scikit-image/scikit-image/wiki/Testing-in-32-bit-environment)
 
 Planning for upcoming events:
 
