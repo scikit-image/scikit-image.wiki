@@ -28,11 +28,17 @@ pip install Cython numpy nose
 pip install -f https://5cf40426d9f06eb7461d-6fe47d9331aba7cd62fc36c7196769e4.ssl.cf2.rackcdn.com matplotlib
 ```
 
-__Step 4.__ Execute the tests (specific one, in this example):
+__Step 4.__ Install `pytest`, and execute the tests:
 ```
-cd /io  # now in scikit-image directory from host
+pip install --user pytest
+# Switch to `scikit-image` directory from host
+cd /io
+# Install `scikit-image` in development mode
 pip install -e .
-nosetests skimage/filters/tests/test_thresholding.py:test_threshold_minimum
+# Run all tests
+python -c "import pytest; import skimage; pytest.main([skimage.pkg_dir])"
+# or a specific test by feeding a path to `pytest.main`
+python -c "import pytest; import skimage; pytest.main(['./skimage/morphology/tests/test_grey.py'])"
 ```
 
 Acknowledgments
