@@ -30,15 +30,15 @@ pip install -f https://5cf40426d9f06eb7461d-6fe47d9331aba7cd62fc36c7196769e4.ssl
 
 __Step 4.__ Install `pytest`, and execute the tests:
 ```
-pip install --user pytest
+pip install pytest
 # Switch to `scikit-image` directory from host
 cd /io
 # Install `scikit-image` in development mode
 pip install -e .
 # Run all tests
-python -c "import pytest; import skimage; pytest.main([skimage.pkg_dir])"
+PYTHONPATH=. pytest skimage
 # or a specific test by feeding a path to `pytest.main`
-python -c "import pytest; import skimage; pytest.main(['./skimage/morphology/tests/test_grey.py'])"
+PYTHONPATH=. pytest skimage/morphology/tests/test_grey.py
 ```
 
 Acknowledgments
