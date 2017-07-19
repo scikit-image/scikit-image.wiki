@@ -6,6 +6,7 @@
 
 ## Implement Algorithms
 
+* [Enhanced Correlation Coefficient](http://ieeexplore.ieee.org/abstract/document/4515873/) (useful for registration)
 * Contour following as described in Suzuki, S. and Abe, K., "Topological Structural Analysis of Digitized Binary Images by Border Following". CVGIP 30 1, pp 32-46 (1985).
 * Unify [image registration](http://pyimreg.github.io/)
 * [COSFIRE](http://www.cs.rug.nl/~george/articles/PAMI2013.pdf) [see also [George Azzopardi's publications](http://www.cs.rug.nl/~george/research-activities/)]
