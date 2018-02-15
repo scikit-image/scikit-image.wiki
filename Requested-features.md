@@ -6,6 +6,7 @@
 
 ## Implement Algorithms
 
+* Add Eldad Afik's [ring detector](https://github.com/eldad-a/ridge-directed-ring-detector)
 * Add [BM3D denoising](https://www.researchgate.net/publication/246418250_Image_denoising_with_block-matching_and_3D_filtering) (see also [IPOL publication](http://www.ipol.im/pub/art/2012/l-bm3d/))
 * [Enhanced Correlation Coefficient](http://ieeexplore.ieee.org/abstract/document/4515873/) (useful for registration)
 * Contour following as described in Suzuki, S. and Abe, K., "Topological Structural Analysis of Digitized Binary Images by Border Following". CVGIP 30 1, pp 32-46 (1985).
