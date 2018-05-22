@@ -14,7 +14,7 @@ In case of emergency:
 
 Planning for upcoming events:
 
-- [SciPy 2017 tutorial ideas](SciPy2017-Tutorial-Ideas)
+- (Berkeley sprint May 2018)[https://github.com/scikit-image/scikit-image/wiki/UC-Berkeley-(BIDS)-sprint,-May-28-Jun-2-2018)
 
 ---
 
