@@ -21,6 +21,12 @@ docker pull matthewbrett/trusty:32
 docker run --rm -ti -e PYTHON_VERSION=2.7 -v $PWD:/io matthewbrett/trusty:32 /bin/bash
 ```
 
+Note: if you have `selinux` installed on your host computer (such as on Fedora), you need to disable it before running the docker image otherwise the docker image will not be able to access the directory where you cloned `scikit-image`. You could copy it to the docker image, but then you would have to recompile your 32 bit version every time.
+Do so with
+```
+sudo setenforce 0
+```
+
 __Step 3.__ Install the basic dependencies:
 ```
 pip install Cython numpy nose
