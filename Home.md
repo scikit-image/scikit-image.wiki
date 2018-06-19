@@ -11,6 +11,7 @@ For the reference and inspiration, see the following:
 In case of emergency:
 
 - [Testing in 32-bit environment](https://github.com/scikit-image/scikit-image/wiki/Testing-in-32-bit-environment)
+- [Remote Desktop for inspecting AppVeyor builds](https://www.gep13.co.uk/blog/how-to-use-appveyor-remote-desktop-connection)
 
 Planning for upcoming events:
 
