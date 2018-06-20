@@ -3,6 +3,10 @@ Welcome to the scikit-image wiki
 
 If you're __looking for something to work on__, please see our list of [[requested features]].
 
+Benchmarks:
+
+- http://pandas.pydata.org/speed/
+
 For the reference and inspiration, see the following:
 
 - [List of well-written Pull Requests](Model-PRs)
