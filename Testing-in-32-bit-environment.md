@@ -11,8 +11,7 @@ All of the steps below are written in the assumption that you have `docker` inst
 __Step 1.__ Get a local copy of `scikit-image`, and switch to the branch you are going to test (`master` in our case):
 ```
 cd scikit-image
-git checkout master
-git pull
+git checkout v0.14.x
 ```
 
 __Step 2.__ Get the following `docker` image:
@@ -29,14 +28,14 @@ sudo setenforce 0
 
 __Step 3.__ Install the basic dependencies:
 ```
-pip install Cython numpy nose
+pip install Cython numpy
 # Matplotlib i686 wheels are not on pypi
 pip install -f https://5cf40426d9f06eb7461d-6fe47d9331aba7cd62fc36c7196769e4.ssl.cf2.rackcdn.com matplotlib
 ```
 
-__Step 4.__ Install `pytest`, and execute the tests:
+__Step 4.__ Install `pytest` and `pytest-xdist` (to run the tests in parallel), and execute the tests:
 ```
-pip install pytest
+pip install pytest pytest-xdist
 # Switch to `scikit-image` directory from host
 cd /io
 # Install `scikit-image` in development mode
@@ -46,6 +45,8 @@ PYTHONPATH=. pytest skimage
 # or a specific test by feeding a path to `pytest.main`
 PYTHONPATH=. pytest skimage/morphology/tests/test_grey.py
 ```
+
+If you have `pytest-xdist` installed, run tests in parallel by adding the arguments `-n 4` to the `pytest` command.
 
 Acknowledgments
 ---------------
