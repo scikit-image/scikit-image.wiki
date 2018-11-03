@@ -1,3 +1,6 @@
+WARNING: this page has not been updated for a while and does not reflect our current top priorities...
+
+
 ## Administrative and web
 
 * Improve website (ask Stéfan for details)
