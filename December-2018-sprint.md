@@ -16,3 +16,4 @@ add your name here
 4. An exhibition gallery where researchers and companies can showcase their
 work
 
+- Emma: work on open PRs + user guide
