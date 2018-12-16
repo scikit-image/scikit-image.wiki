@@ -17,3 +17,7 @@ add your name here
 work
 
 - Emma: work on open PRs + user guide
+
+List of stalled PRs which could be taken over
+- #742 (Hausdorff distance)
+- median filter for floating point type, using ``ndimage.median_filter``.
