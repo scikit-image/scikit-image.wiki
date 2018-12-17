@@ -2,7 +2,7 @@
 
 **Location**: Mines Paristech, 60 boulevard St Michel Paris
 
-**Whom**: 
+**Who**: 
 add your name here
 
 **What**:
@@ -21,6 +21,11 @@ work
 - Guillaume: 
     - Work on the ObjectDetector (check the compatibility with scikit-learn)
     - Other PRs and review
+
+- Juan:
+    - review Kira's PR #3125
+    - review Thomas's Attribute operators after his talk
+    - check using pooch to add Claire McQuinn's 3D dataset #2513 #3323 #3384
 
 List of stalled PRs which could be taken over
 - #742 (Hausdorff distance)
