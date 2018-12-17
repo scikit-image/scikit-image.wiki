@@ -11,6 +11,7 @@ For the reference and inspiration, see the following:
 
 - [List of well-written Pull Requests](Model-PRs)
 - [Bird's-eye view on the repository graph](https://veniversum.me/git-visualizer/?owner=scikit-image&repo=scikit-image)
+- [Package download statistics](https://pypistats.org/packages/scikit-image)
 
 In case of emergency:
 
