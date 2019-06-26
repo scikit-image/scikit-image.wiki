@@ -81,8 +81,6 @@ or tests.
 * Finish up interactive Docker gallery
 * Add examples to the gallery
 * Write topics for the [user guide](http://skimage.org/docs/dev/user_guide.html).
-* Integrate BiBTeX plugin into Sphinx build
-* ~~Export examples as IPython notebooks~~
 
 ## Build and testing
 
