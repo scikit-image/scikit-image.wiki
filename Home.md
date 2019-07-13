@@ -1,6 +1,3 @@
-Welcome to the scikit-image wiki
---------------------------------
-
 <h3>Looking for something to work on? See our list of [[requested features]].</h3>
 
 Benchmarks:
