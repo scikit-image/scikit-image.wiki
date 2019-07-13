@@ -21,4 +21,4 @@ Planning for upcoming events:
 
 ---
 
-Join us for the next sprint at __TBA__.
+Join us for the next sprint at **SciPy2019**.
