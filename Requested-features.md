@@ -57,8 +57,9 @@ or tests.
 
 ## viewer
 
+_Slated for deprecation_
+
 * Improve the paint tool to be smooth
-* ~~Using the visualization tools, add an FFT-domain image editor~~ [done as external tool by Vighnesh]
 * Add fuzzy and lasso selectors
 * Reimplement viewer in Javascript
 
