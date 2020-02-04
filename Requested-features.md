@@ -50,6 +50,7 @@ or tests.
 * Should take kernel or function for parameter (currently only takes function)
 * Kernel shape should be specifiable (currently defaults to image shape)
 * Fast, SSE2 convolution (see prototype in pull requests) [let's see where LLVM + GPU frameworks go]
+* Correlation with sparse kernels: https://github.com/jni/skan/blob/ce6b0af1b6541371cbaa173c866694cc3ed3d659/skan/vendored/thresholding.py#L19-L71
 
 ## io
 
