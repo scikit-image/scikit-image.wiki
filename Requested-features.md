@@ -24,11 +24,6 @@ In doubt, open an issue.
   [Algorithm overview](http://www.tcs.fudan.edu.cn/rudolf/Courses/Algorithms/Alg_cs_07w/Webprojects/Zhaobo_hull/index.html#section26>).
   [One free implementation](http://cm.bell-labs.com/cm/cs/who/clarkson/2dch.c>).
   (Compare against current implementation.)
-* ~~Convex hulls of objects in a labels matrix (simply adapt current convex hull 
-  image code--this one's low hanging fruit).  Generalise this solution to also
-  skeletonize objects in a labels matrix.~~
-* ~~Binary features (BRIEF, BRISK, FREAK) (gsoc project).~~
-* ~~[STAR features](http://pr.willowgarage.com/wiki/Star_Detector>) (gsoc project).~~
 * [Blurring kernel estimation](https://groups.google.com/forum/?fromgroups#!searchin/scikit-image/challenge/scikit-image/phSilruONQE/D-L_3GmL_QAJ); also see [this paper](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
 * [Blob Detection](https://en.wikipedia.org/wiki/Blob_detection)
    * ~~Laplacian of Gaussian(LoG)~~
