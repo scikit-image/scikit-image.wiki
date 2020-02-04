@@ -25,7 +25,6 @@ In doubt, open an issue.
   - Largely implemented: https://github.com/scikit-image/scikit-image/pull/1570
 * Graph cut segmentation
   - Partially implemented as part of Region Adjacency Graph work
-* [Image colorization](http://www.cs.huji.ac.il/~yweiss/Colorization/).
 * Fast 2D convex hull (consider using CellProfiler version).
   [Algorithm overview](http://www.tcs.fudan.edu.cn/rudolf/Courses/Algorithms/Alg_cs_07w/Webprojects/Zhaobo_hull/index.html#section26>).
   [One free implementation](http://cm.bell-labs.com/cm/cs/who/clarkson/2dch.c>).
