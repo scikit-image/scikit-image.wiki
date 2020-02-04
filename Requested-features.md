@@ -21,10 +21,6 @@ In doubt, open an issue.
 * [Fast Radon Transform](http://www.pnas.org/content/103/51/19249.full)
   - Brady, "A Fast Discrete Approximation Algorithm for the Radon Transform", SIAM J. Comput., 27(1), 2006
   - A fast digital Radon transform--An efficient means for evaluating the Hough transform WA Götz, HJ Druckmüller - Pattern Recognition, 1996
-* [Face detection](https://groups.google.com/d/msg/scikit-image/Vx0hqtp9pyc/exKUsD_BEZUJ)
-  - Largely implemented: https://github.com/scikit-image/scikit-image/pull/1570
-* Graph cut segmentation
-  - Partially implemented as part of Region Adjacency Graph work
 * Fast 2D convex hull (consider using CellProfiler version).
   [Algorithm overview](http://www.tcs.fudan.edu.cn/rudolf/Courses/Algorithms/Alg_cs_07w/Webprojects/Zhaobo_hull/index.html#section26>).
   [One free implementation](http://cm.bell-labs.com/cm/cs/who/clarkson/2dch.c>).
