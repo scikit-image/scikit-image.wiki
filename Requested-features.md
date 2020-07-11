@@ -52,10 +52,6 @@ or tests.
 * Fast, SSE2 convolution (see prototype in pull requests) [let's see where LLVM + GPU frameworks go]
 * [Correlation with sparse kernels](https://github.com/jni/skan/blob/ce6b0af1b6541371cbaa173c866694cc3ed3d659/skan/vendored/thresholding.py#L19-L71)
 
-## io
-
-* Update `qt_plugin.py` and other plugins to view collections [initial version done for matplotlib, but can be much improved]
-
 ## viewer
 
 _Slated for deprecation_
@@ -69,3 +65,8 @@ _Slated for deprecation_
 * Finish up interactive Docker gallery
 * Add examples to the gallery
 * Write topics for the [user guide](http://skimage.org/docs/dev/user_guide.html).
+
+## website
+
+* Port to Hugo
+* Add gallery of contributors
