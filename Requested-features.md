@@ -34,7 +34,7 @@ In doubt, open an issue.
 
 ## Drawing (directly on an ndarray)
 
-* Text rendering [using matplotlib](https://gist.github.com/pelson/bf7cd805ea2d3eabc6a4) [another example](https://gist.github.com/neothemachine/ec1d11172d4edf8221af); See #877
+* Text rendering [using matplotlib](https://gist.github.com/pelson/bf7cd805ea2d3eabc6a4) [another example](https://gist.github.com/neothemachine/ec1d11172d4edf8221af); See [#877](https://github.com/scikit-image/scikit-image/issues/877)
 
 ## Adapt existing code for use
 
