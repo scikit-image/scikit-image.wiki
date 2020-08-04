@@ -70,4 +70,3 @@ _Slated for deprecation_
 ## website
 
 * Port to Hugo
-* Add gallery of contributors
