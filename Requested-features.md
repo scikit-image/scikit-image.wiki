@@ -1,7 +1,7 @@
 # WARNING: 
 
 **this page is updated infrequently, so does not always reflect our current top priorities...**
-In doubt, open an issue.
+When in doubt, open an issue to discuss.
 
 ## Administrative and web
 
