@@ -1,6 +1,6 @@
 # WARNING: 
 
-**this page is updated infrequently, so does not always reflect our current top priorities...**
+**This page is updated infrequently, and does not always reflect our current top priorities.**
 When in doubt, open an issue to discuss.
 
 ## Administrative and web
