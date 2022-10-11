@@ -1,11 +1,12 @@
 # WARNING: 
 
-**This page is updated infrequently, and does not always reflect our current top priorities.**
-When in doubt, open an issue to discuss.
+**This page is updated infrequently, and does not always reflect our current top priorities. Please refer to the [Feature request issue tag](https://github.com/scikit-image/scikit-image/labels/%3Apray%3A%20Feature%20request) instead.**
+
+Before adding a new feature, please discuss it on the [developer forum](https://discuss.scientific-python.org/c/contributor/skimage) first.
 
 ## Administrative and web
 
-* Improve website (ask Stéfan for details)
+* Port website to Hugo (ask Stéfan for details)
 * Get interactive gallery running again
 * Add survey to website (see e.g. https://getsitecontrol.com/)
 
@@ -66,7 +67,3 @@ _Slated for deprecation_
 * Finish up interactive Docker gallery
 * Add examples to the gallery
 * Write topics for the [user guide](http://skimage.org/docs/dev/user_guide.html).
-
-## website
-
-* Port to Hugo
