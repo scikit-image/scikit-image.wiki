@@ -54,14 +54,6 @@ or tests.
 * Fast, SSE2 convolution (see prototype in pull requests) [let's see where LLVM + GPU frameworks go]
 * [Correlation with sparse kernels](https://github.com/jni/skan/blob/ce6b0af1b6541371cbaa173c866694cc3ed3d659/skan/vendored/thresholding.py#L19-L71)
 
-## viewer
-
-_Slated for deprecation_
-
-* Improve the paint tool to be smooth
-* Add fuzzy and lasso selectors
-* Reimplement viewer in Javascript
-
 ## docs
 
 * Finish up interactive Docker gallery
