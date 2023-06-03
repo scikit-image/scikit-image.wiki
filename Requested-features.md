@@ -58,4 +58,4 @@ or tests.
 
 * Finish up interactive Docker gallery
 * Add examples to the gallery
-* Write topics for the [user guide](http://skimage.org/docs/dev/user_guide.html).
+* Write topics for the [user guide](https://scikit-image.org/docs/dev/user_guide/).
