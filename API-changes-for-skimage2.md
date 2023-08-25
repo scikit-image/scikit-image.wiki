@@ -39,6 +39,7 @@ These changes are difficult to do with deprecations.
 - [ ] Have `skimage.draw` functions use a `center` argument rather than row, col for 2D and row, col, plane for 3D.[#2538 (comment)](https://github.com/scikit-image/scikit-image/issues/2538#issuecomment-531203041)
 - [ ]  Unify API on seed keyword for random seeds / generator [#6258](https://github.com/scikit-image/scikit-image/pull/6258)
 - [ ] Remove legacy property names. We have some properties that have even been renamed twice, leaving a mess of legacy names that are still supported, but create confusion for users. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
+- [ ] For algorithms that expect binary images, conform the way scikit-image deals with this. Either, only accept binary images or convert implicitly to binary images everywhere. [#7095 (comment)](https://github.com/scikit-image/scikit-image/pull/7095#issuecomment-1693596992)
 
 ### `skimage.feature`
 
@@ -63,6 +64,7 @@ These changes are difficult to do with deprecations.
 - [ ] Use consistent API and parameters for footprint generation. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
   - These are currently a mess of size, width, height, m, n, radius, etc. [#4536](https://github.com/scikit-image/scikit-image/issues/4536). I would argue that we really only need a n-dimensional rectangle implementation rather than separate square, rectangle, cube, etc. Likewise an n-dimensional sphere (or more generally an n-dimensinal ellipse) rather than ball and disk.I would argue that the shape is not quite right currently in disk/ball/ellipse generation functions and should be changed (needing adjustment by 0.5 pixels internally): [(dead discussion link?)](https://github.com/scikit-image/scikit-image/discussions/5652)
 - [ ] Maybe consolidate footprint generating functions in their public `footprint` namespace or even `skimage.shapes` module? [#2538](https://github.com/scikit-image/scikit-image/issues/2538)
+- 
 
 ### `skimage.transform`
 
