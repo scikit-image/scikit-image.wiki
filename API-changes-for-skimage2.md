@@ -38,7 +38,7 @@ These changes are difficult to do with deprecations.
   - Currently we have 21 functions that use boundary mode names compatible with scipy.ndimage while we have another set of 12 functions that use names compatible with numpy.pad. Filtering/morphology functions tend to use the scipy.ndimage names while those in restoration/transforms tend to use the NumPy ones. Out of these the subtle difference between reflect/mirror/symmetric can be quite confusing to users with reflect unfortunately being a valid name, but with different behavior in the two conventions!
   - The list of specific funtions following each convention is here: [dead discussion link?](https://github.com/scikit-image/scikit-image/discussions/5651#discussioncomment-1492429)
 - [ ] Have `skimage.draw` functions use a `center` argument rather than row, col for 2D and row, col, plane for 3D.[#2538 (comment)](https://github.com/scikit-image/scikit-image/issues/2538#issuecomment-531203041)
-- [ ]  Unify API on seed keyword for random seeds / generator [#6258](https://github.com/scikit-image/scikit-image/pull/6258)
+- [X]  Unify API on seed keyword for random seeds / generator [#6258](https://github.com/scikit-image/scikit-image/pull/6258)
 - [ ] Remove legacy property names. We have some properties that have even been renamed twice, leaving a mess of legacy names that are still supported, but create confusion for users. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
 - [ ] For algorithms that expect binary images, conform the way scikit-image deals with this. Either, only accept binary images or convert implicitly to binary images everywhere. [#7095 (comment)](https://github.com/scikit-image/scikit-image/pull/7095#issuecomment-1693596992)
 
