@@ -18,6 +18,7 @@ These should be doeable with normal deprecations.
 - [ ] Consistently use `workers` for any parameter related to the number of threads/processes instead of `num_workers`, `num_threads`, etc. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
 - [ ] Resolve API inconsistency between the parameter names `min_size` and `area_threshold` in `remove_small_holes` and `remove_small_objects` [#4003](https://github.com/scikit-image/scikit-image/issues/4003)
 - [ ] Address nomenclature for `perimeter`, `area`, `volume` in `regionprops` for 2D and 3D cases [#3812](https://github.com/scikit-image/scikit-image/issues/3812).
+- [x] Remove `skimage.viewer` module as napari is a more actively developed and more powerful third-party alternative. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
 
 ## Proposed API changes surrounding skimage2
 
@@ -78,7 +79,3 @@ These changes are difficult to do with deprecations.
 ### `skimage.util`
 
 - [ ] Rename `skimage.util.img_as_*` functions to `rescale_to_*`. [#1234](https://github.com/scikit-image/scikit-image/issues/1234)
-
-### `skimage.viewer`
-
-- [x] Remove `skimage.viewer` module as napari is a more actively developed and more powerful third-party alternative. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
