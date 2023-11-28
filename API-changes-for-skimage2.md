@@ -41,7 +41,7 @@ These changes are difficult to do with deprecations.
 - [ ] Have `skimage.draw` functions use a `center` argument rather than row, col for 2D and row, col, plane for 3D.[#2538 (comment)](https://github.com/scikit-image/scikit-image/issues/2538#issuecomment-531203041)
 - [X]  Unify API on seed keyword for random seeds / generator [#6258](https://github.com/scikit-image/scikit-image/pull/6258)
 - [ ] Remove legacy property names. We have some properties that have even been renamed twice, leaving a mess of legacy names that are still supported, but create confusion for users. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
-- [ ] For algorithms that expect binary images, conform the way scikit-image deals with this. Either, only accept binary images or convert implicitly to binary images everywhere. [#7095 (comment)](https://github.com/scikit-image/scikit-image/pull/7095#issuecomment-1693596992)
+- [ ] For algorithms that expect binary images, conform the way scikit-image deals with this. Either, only accept binary images ([maybe preferred](https://github.com/scikit-image/scikit-image/pull/7095#issuecomment-1829765667)) or convert implicitly to binary images everywhere. [#7095 (comment)](https://github.com/scikit-image/scikit-image/pull/7095#issuecomment-1693596992)
 
 ### `skimage.feature`
 
