@@ -16,7 +16,7 @@ These should be doeable with normal deprecations.
 - [ ] Change `output` to `out` in `skimage.filters.gaussian` for consistency with other skimage functions supporting output to a user-provided array. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
   - Older use of an in_place kwarg was already deprecated some places in 0.19).
   - Addressed in [#7225](https://github.com/scikit-image/scikit-image/pull/7225)
-- [ ] Consistently use `workers` for any parameter related to the number of threads/processes instead of `num_workers`, `num_threads`, etc. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796) 
+- [ ] Consistently use `num_workers` / `workers` for any parameter related to the number of threads/processes [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796) 
   - Addressed in [#7302](https://github.com/scikit-image/scikit-image/pull/7302)
 - [ ] Resolve API inconsistency between the parameter names `min_size` and `area_threshold` in `remove_small_holes` and `remove_small_objects` [#4003](https://github.com/scikit-image/scikit-image/issues/4003)
 - [ ] Address nomenclature for `perimeter`, `area`, `volume` in `regionprops` for 2D and 3D cases [#3812](https://github.com/scikit-image/scikit-image/issues/3812).
