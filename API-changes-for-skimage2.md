@@ -6,6 +6,7 @@ Other lists and resources that touch and inform this document:
 - [skimage2 API (GitHub Project)](https://github.com/scikit-image/scikit-image/projects/12)
 - [Registration and warping (GitHub Project)](https://github.com/scikit-image/scikit-image/projects/8) proposes disigning our API for n-dimensional registration.
 - [Old HackMD version of this list](https://hackmd.io/f4_EjhYURxGvxqzaEjPeBQ?both)
+- Timeline & process from [skimage2 coordination meeting](https://github.com/scikit-image/skimage-archive/blob/main/meeting-notes/2024/2024-01-29_skimage2-meeting.md#timeline--process) on January 29, 2024
 
 ## Proposed API changes, doable ahead of skimage2 
 
