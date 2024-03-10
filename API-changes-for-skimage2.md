@@ -79,6 +79,7 @@ These changes are difficult to do with deprecations.
 
 - [ ] Make behavior of the `shear` parameter in `skimage.transform.AffineTransform` consistent with the other ones. passing in a single scalar value should affect horizontal and vertical shear. [#6717 (comment)](https://github.com/scikit-image/scikit-image/pull/6717#issuecomment-1423602071)
 - [ ] Switch API to numpy style rc-coordinates / plan for nd-support. [#3148](https://github.com/scikit-image/scikit-image/pull/3148)
+- [ ] If rescaling behavior in `skimage.transform.warp` is not removed, consider rescaling `cval` as well. [#7336](https://github.com/scikit-image/scikit-image/issues/7336)
 
 ### `skimage.util`
 
