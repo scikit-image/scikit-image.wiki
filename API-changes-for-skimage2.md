@@ -32,7 +32,7 @@ These changes are difficult to do with deprecations.
 ### Whole library
 
 - [ ] Consistently use `image` rather than `img`, `arr`, `data`, etc for image inputs. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
-- [ ] Where function signatures still use `im1, im2`, finally replace them with either `image0, image1` or `reference_image, target_image`. [#4187](https://github.com/scikit-image/scikit-image/pull/4187)
+- [x] Where function signatures still use `im1, im2`, finally replace them with either `image0, image1` or `reference_image, target_image`. [#4187](https://github.com/scikit-image/scikit-image/pull/4187)
    - [x] [Deprecate function plot_matches in favor of plot_matched_features #7255](https://github.com/scikit-image/scikit-image/pull/7255)
    - [x] [Standardize function signature of compare_images. #7322](https://github.com/scikit-image/scikit-image/pull/7322)
 - [ ] Consistently use `label_image` as the parameter name refering to label images. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
