@@ -8,7 +8,7 @@ Other lists and resources that touch and inform this document:
 - [Old HackMD version of this list](https://hackmd.io/f4_EjhYURxGvxqzaEjPeBQ?both)
 - Timeline & process from [skimage2 coordination meeting](https://github.com/scikit-image/skimage-archive/blob/main/meeting-notes/2024/2024-01-29_skimage2-meeting.md#timeline--process) on January 29, 2024
 
-## Proposed API changes, doable ahead of skimage2 
+## Proposed API changes, doable independent of skimage2 
 
 These should be doeable with normal deprecations.
 
@@ -24,6 +24,12 @@ These should be doeable with normal deprecations.
 - [x] Remove `skimage.viewer` module as napari is a more actively developed and more powerful third-party alternative. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
 - [X]  Unify API on seed keyword for random seeds / generator [#5359](https://github.com/scikit-image/scikit-image/issues/5359)
   - [x] [Unify API on seed keyword for random seeds / generator](https://github.com/scikit-image/scikit-image/pull/6258)
+- [x] Where function signatures still use `im1, im2`, finally replace them with either `image0, image1` or `reference_image, target_image`. [#4187](https://github.com/scikit-image/scikit-image/pull/4187)
+   - [x] [Deprecate function plot_matches in favor of plot_matched_features #7255](https://github.com/scikit-image/scikit-image/pull/7255)
+   - [x] [Standardize function signature of compare_images. #7322](https://github.com/scikit-image/scikit-image/pull/7322)
+- [ ] Audit our modules to cluster functions based on purpose and "interchangeability". [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
+  - "The "big picture" in this case is to be sklearn-like in that it will enable easier interoperability between skimage and libraries replicating or extending the skimage API."
+
 
 ## Proposed API changes surrounding skimage2
 
@@ -32,15 +38,10 @@ These changes are difficult to do with deprecations.
 ### Whole library
 
 - [ ] Consistently use `image` rather than `img`, `arr`, `data`, etc for image inputs. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
-- [x] Where function signatures still use `im1, im2`, finally replace them with either `image0, image1` or `reference_image, target_image`. [#4187](https://github.com/scikit-image/scikit-image/pull/4187)
-   - [x] [Deprecate function plot_matches in favor of plot_matched_features #7255](https://github.com/scikit-image/scikit-image/pull/7255)
-   - [x] [Standardize function signature of compare_images. #7322](https://github.com/scikit-image/scikit-image/pull/7322)
 - [ ] Consistently use `label_image` as the parameter name refering to label images. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
 - [ ] Consistently preserve the range of user-provided inputs [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796).
   - See also this argument in [#3009 (comment)](https://github.com/scikit-image/scikit-image/issues/3009#issuecomment-644533409) for not rescaling to [0, 1], [#5281 (comment)](https://github.com/scikit-image/scikit-image/pull/5281#issuecomment-864646679), and [Remove preserve_range kwarg #6319](https://github.com/scikit-image/scikit-image/pull/6319)
 - [ ] Functions that take in x/y (transposed) coordinates should take axis-aligned (aka rc) coordinates instead. [(dead discussion link?)](https://github.com/scikit-image/scikit-image/discussions/5651#discussioncomment-1492411), [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
-- [ ] Audit our modules to cluster functions based on purpose and "interchangeability". [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
-  - "The "big picture" in this case is to be sklearn-like in that it will enable easier interoperability between skimage and libraries replicating or extending the skimage API."
 - [ ] Unify boundary extension mode names used across the library. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
   - Currently we have 21 functions that use boundary mode names compatible with scipy.ndimage while we have another set of 12 functions that use names compatible with numpy.pad. Filtering/morphology functions tend to use the scipy.ndimage names while those in restoration/transforms tend to use the NumPy ones. Out of these the subtle difference between reflect/mirror/symmetric can be quite confusing to users with reflect unfortunately being a valid name, but with different behavior in the two conventions!
   - The list of specific funtions following each convention is here: [dead discussion link?](https://github.com/scikit-image/scikit-image/discussions/5651#discussioncomment-1492429)
