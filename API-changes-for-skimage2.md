@@ -30,6 +30,7 @@ These should be doeable with normal deprecations.
 - [ ] Audit our modules to cluster functions based on purpose and "interchangeability". [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
   - "The "big picture" in this case is to be sklearn-like in that it will enable easier interoperability between skimage and libraries replicating or extending the skimage API."
 - [ ] Potentially move thresholding functions to their own new submodule, e.g. `skimage.binarize`. [#2538](https://github.com/scikit-image/scikit-image/issues/2538)
+- [ ] Rename `skimage.util.img_as_*` functions to `rescale_to_*`. [#1234](https://github.com/scikit-image/scikit-image/issues/1234)
 
 
 ## Proposed API changes surrounding skimage2
@@ -85,5 +86,3 @@ These changes are difficult to do with deprecations.
 - [ ] If rescaling behavior in `skimage.transform.warp` is not removed, consider rescaling `cval` as well. [#7336](https://github.com/scikit-image/scikit-image/issues/7336)
 
 ### `skimage.util`
-
-- [ ] Rename `skimage.util.img_as_*` functions to `rescale_to_*`. [#1234](https://github.com/scikit-image/scikit-image/issues/1234)
