@@ -29,6 +29,7 @@ These should be doeable with normal deprecations.
    - [x] [Standardize function signature of compare_images. #7322](https://github.com/scikit-image/scikit-image/pull/7322)
 - [ ] Audit our modules to cluster functions based on purpose and "interchangeability". [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
   - "The "big picture" in this case is to be sklearn-like in that it will enable easier interoperability between skimage and libraries replicating or extending the skimage API."
+- [ ] Potentially move thresholding functions to their own new submodule, e.g. `skimage.binarize`. [#2538](https://github.com/scikit-image/scikit-image/issues/2538)
 
 
 ## Proposed API changes surrounding skimage2
@@ -58,7 +59,6 @@ These changes are difficult to do with deprecations.
 
 - [ ] Make functions in `skimage.filters.threshold` behave consistently. [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
   - Many currently return a numeric threshold value, but some return a thresholded image instead. It is likely that most users want the actual thresholded image, so that should be the default? 
-- [ ] Potentially move thresholding functions to their own new submodule, e.g. `skimage.binarize`. [#2538](https://github.com/scikit-image/scikit-image/issues/2538)
 
 ### `skimage.future`
 
