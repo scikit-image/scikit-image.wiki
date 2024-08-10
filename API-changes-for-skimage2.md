@@ -75,6 +75,11 @@ These changes are difficult to do with deprecations.
 - [ ] Maybe consolidate footprint generating functions in their public `footprint` namespace or even `skimage.shapes` module? [#2538](https://github.com/scikit-image/scikit-image/issues/2538)
 - [ ] Update API and behavior of morphological filters as described in [#7238](https://github.com/scikit-image/scikit-image/issues/7238).
 
+### `skimage.restoration`
+
+- [ ] Remove default clipping to and switch to `clip=False` as the new default in deconvolution functions in `skimage.restoration` [#7477 (comment)](https://github.com/scikit-image/scikit-image/pull/7477#discussion_r1712749908).
+
+
 ### `skimage.segmentation`
 
 - [ ] In `watershed` function, compute local minima with `ski.morphology.label(ski.morphology.local_minima(image))` [#7117](https://github.com/scikit-image/scikit-image/issues/7117)?
