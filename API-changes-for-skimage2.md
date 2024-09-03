@@ -12,6 +12,8 @@ Other lists and resources that touch and inform this document:
 
 These changes are difficult to do with deprecations.
 
+### Whole library
+
 - [ ] Consistently **preserve the range of user-provided inputs** [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
     - How do we handle this for functions that *do* need to know the range?
     - Examples?
@@ -66,6 +68,8 @@ These changes are difficult to do with deprecations.
 
 - [ ] Make behavior of the `shear` parameter in `skimage.transform.AffineTransform` consistent [#6717 (comment)](https://github.com/scikit-image/scikit-image/pull/6717#issuecomment-1423602071
     - **Sprint decision:** Passing in a single scalar value shouldn't be interpreted as `shear_x, shear_y = (shear, 0)`. Force user to pass a tuple. )
+
+---
 
 ## Proposed API changes, doable independent of skimage2
 
