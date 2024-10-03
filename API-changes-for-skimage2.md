@@ -40,6 +40,10 @@ These changes are difficult to do with deprecations.
 - [ ] Use Euclidean distance in `skimage.feature.peak_local_max` as new default for the `p_norm` parameter [#6608](https://github.com/scikit-image/scikit-image/issues/6608)
 	- **Sprint: still relevant and agree**
 
+### `skimage.filters`
+
+- [ ] Switch the sign of the internal Laplace operator in `skimage.filters.laplace` so that it returns a negative number at the position of a maximum. [#7357](https://github.com/scikit-image/scikit-image/issues/7357)
+
 ### `skimage.measure`
 
 - Change regionprops so that indices match labels [#2755](https://github.com/scikit-image/scikit-image/issues/2755)
