@@ -94,6 +94,7 @@ These should be doable with normal deprecations, right away.
 - [ ] `binary_` morphological functions should be deprecated because they use SciPy's (regressed) slow versions under the hood [scipy/scipy#13991](https://github.com/scipy/scipy/issues/13991), [#1990](https://github.com/scikit-image/scikit-image/issues/1190)
 	- If we add back a faster binary version at some point, can just do it internally for binary input
 - [ ] Turn `skimage.io` module into a thin wrapper around imageio [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
+  - [Deprecate skimage.io plugin infrastructure #7353](https://github.com/scikit-image/scikit-image/pull/7353)
 - [ ] Unify interface for algorithms that expect binary images. Either, only accept binary images ([maybe preferred](https://github.com/scikit-image/scikit-image/pull/7095#issuecomment-1829765667)) or convert implicitly to binary images everywhere. [#7095 (comment)](https://github.com/scikit-image/scikit-image/pull/7095#issuecomment-1693596992)
     - Team sense: require user to explicitly convert. This avoids accidentally accepting the wrong argument (user passes in image, instead of mask, e.g.).
     - Not skimage2, can be done right now.
