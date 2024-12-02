@@ -14,6 +14,7 @@ These changes are difficult to do with deprecations.
 
 ### Whole library
 
+- [ ] Remove skimage2 namespace, so that utility functions like `img_as_float` have to be accessed via the `util` subpackage.  
 - [ ] Consistently **preserve the range of user-provided inputs** [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796)
     - How do we handle this for functions that *do* need to know the range?
     - Examples?
