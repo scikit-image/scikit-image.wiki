@@ -80,6 +80,7 @@ These changes are difficult to do with deprecations.
 
 These should be doable with normal deprecations, right away.
 
+- [ ] Add a `coordinates` or similar flag to each function in `skimage.transform`, to change it from working with `xy` to `rc`. For 2.0, we'll change the default from `xy` to `rc`.
 - [ ] Maybe consolidate footprint generating functions in their public `footprint` namespace or even `skimage.shapes` module? [#2538](https://github.com/scikit-image/scikit-image/issues/2538)
   - `ski.morphology.footprint.disk` vs `ski.morphology.footprint_disk`? Probably will stick to single level deep submodule, to make it easier to discover: `footprint_*`.
   - [x] [Replace square, rectangle, cube with footprint_rectangular #7566](https://github.com/scikit-image/scikit-image/pull/7566)
