@@ -153,3 +153,4 @@ These should be doable with normal deprecations, right away.
       - In this case, we can also immediately rename the functions to whatever we want. Recall `threshold_image_*`  vs `threshold_` discussion.
 - [ ] Rename `skimage.util.img_as_*` functions to `rescale_to_*`. [#1234](https://github.com/scikit-image/scikit-image/issues/1234)
   - S: +1 With scaling / data-type range interpretation deprecated in most contexts, it makes sense to be explicit here.
+  - [ ] [Rename img_as_* functions to rescale_to_* #7697](https://github.com/scikit-image/scikit-image/pull/7697)
