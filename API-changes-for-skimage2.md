@@ -56,6 +56,7 @@ These changes are difficult to do with deprecations.
 
 - [ ] Update API and behavior of morphological filters as described in [#7238](https://github.com/scikit-image/scikit-image/issues/7238). Change default mode to `"ignore"` to have less impact
 	- **Sprint: still want this and need skimage2**
+- [ ] Set `mirror` to same value for gray and binary morphology operators (see [#6695](https://github.com/scikit-image/scikit-image/pull/6695))
 
 ### `skimage.restoration`
 
