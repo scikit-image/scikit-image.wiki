@@ -3,8 +3,8 @@ Other lists and resources that touch and inform this document:
 - [Meta-issue: pending API changes for 1.0 #5439](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796) ([comment](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796) pulled into this doc on 2023-02-10)
 - [A pragmatic pathway towards skimage2 (discuss.scientific-python.org/t/530)](https://discuss.scientific-python.org/t/a-pragmatic-pathway-towards-skimage2/530/10)
 - [Restructuring of API #2538](https://github.com/scikit-image/scikit-image/issues/2538)
-- [skimage2 API (GitHub Project)](https://github.com/scikit-image/scikit-image/projects/4)
-- [Registration and warping (GitHub Project)](https://github.com/scikit-image/scikit-image/projects/5) proposes designing our API for n-dimensional registration.
+- [skimage2 API (GitHub Project)](https://github.com/orgs/scikit-image/projects/4)
+- [Registration and warping (GitHub Project)](https://github.com/orgs/scikit-image/projects/5) proposes designing our API for n-dimensional registration.
 - [Old HackMD version of this list](https://hackmd.io/f4_EjhYURxGvxqzaEjPeBQ?both)
 - Timeline & process from [skimage2 coordination meeting](https://github.com/scikit-image/skimage-archive/blob/main/meeting-notes/2024/2024-01-29_skimage2-meeting.md#timeline--process) on January 29, 2024
 
