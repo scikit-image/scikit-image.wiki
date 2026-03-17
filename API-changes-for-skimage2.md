@@ -38,8 +38,9 @@ These changes are difficult to do with deprecations.
 
 - [ ] `skimage.feature.canny`'s `mode` argument should not default to `constant`, since that usually results in an edge on the boundary. [#6874 (comment)](https://github.com/scikit-image/scikit-image/pull/6874#issuecomment-1500554308) [#5439 (comment)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1500549134)
 	- **Sprint: still relevant, should be changed to `"nearest"`**
-- [ ] Use Euclidean distance in `skimage.feature.peak_local_max` as new default for the `p_norm` parameter [#6608](https://github.com/scikit-image/scikit-image/issues/6608)
+- [x] Use Euclidean distance in `skimage.feature.peak_local_max` as new default for the `p_norm` parameter [#6608](https://github.com/scikit-image/scikit-image/issues/6608)
 	- **Sprint: still relevant and agree**
+    - Implemented in [#8039](https://github.com/scikit-image/scikit-image/pull/8039)
 
 ### `skimage.filters`
 
