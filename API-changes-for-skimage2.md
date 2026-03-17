@@ -21,6 +21,7 @@ These changes are difficult to do with deprecations.
     - If range needs to be known, it is a required user keyword, `data_range=...`.
   - See also this argument in [#3009 (comment)](https://github.com/scikit-image/scikit-image/issues/3009#issuecomment-644533409) for not rescaling to [0, 1], [#5281 (comment)](https://github.com/scikit-image/scikit-image/pull/5281#issuecomment-864646679), and [Remove preserve_range kwarg #6319](https://github.com/scikit-image/scikit-image/pull/6319)
   - [ ] Remove `preserve_range` and don't scale cval in `skimage.transform.warp` [#7336](https://github.com/scikit-image/scikit-image/issues/7336)
+  - Funcs using `img_as_float` internally: [Tracking: Optional range preservation #7796](https://github.com/scikit-image/scikit-image/issues/7796)
   - **Sprint: No need for cval rescale, once `preserve_range` is always True in skimage2**
 - [ ] **Functions** that take in x/y (transposed) coordinates **should take axis-aligned (aka rc) coordinates** instead. [#5439 (Juan's request)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-866642190), [#5439 (Greg's list)](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796). related: [#2275](https://github.com/scikit-image/scikit-image/issues/2275)
     - past tentative work (closed PR): [#3148](https://github.com/scikit-image/scikit-image/pull/3148)
