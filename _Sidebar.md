@@ -1,0 +1,1 @@
+[skimage2 porting roadmap](https://github.com/scikit-image/scikit-image/wiki/skimage2-porting-roadmap)
