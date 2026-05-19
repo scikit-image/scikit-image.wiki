@@ -4,9 +4,6 @@
 
 [skimage2 porting roadmap](https://github.com/scikit-image/scikit-image/wiki/skimage2-porting-roadmap)
 
-Benchmarks:
-
-- http://pandas.pydata.org/speed/
 
 For the reference and inspiration, see the following:
 
