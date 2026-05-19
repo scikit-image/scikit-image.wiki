@@ -2,6 +2,8 @@
 
 [Developer Github queries](https://github.com/scikit-image/scikit-image/wiki/Useful-Github-Queries)
 
+[skimage2 porting roadmap](https://github.com/scikit-image/scikit-image/wiki/skimage2-porting-roadmap)
+
 Benchmarks:
 
 - http://pandas.pydata.org/speed/
