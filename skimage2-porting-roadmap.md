@@ -1,5 +1,3 @@
-# skimage2 Roadmap
-
 > Auto-generated from GitHub issues/PRs with the labels
 > "🥾 Path to skimage2" and "✋ Wait for skimage2"
 > in the [scikit-image/scikit-image](https://github.com/scikit-image/scikit-image) repository,
