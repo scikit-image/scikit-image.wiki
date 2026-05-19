@@ -1,8 +1,8 @@
 <h3>Looking for something to work on? See our list of [[requested features]].</h3>
 
-[Developer Github queries](https://github.com/scikit-image/scikit-image/wiki/Useful-Github-Queries)
-
 [skimage2 porting roadmap](https://github.com/scikit-image/scikit-image/wiki/skimage2-porting-roadmap)
+
+[Developer Github queries](https://github.com/scikit-image/scikit-image/wiki/Useful-Github-Queries)
 
 For reference and inspiration, see the following:
 
