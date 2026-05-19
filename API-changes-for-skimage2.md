@@ -12,6 +12,8 @@ Other lists and resources that touch and inform this document:
 
 ## Proposed API changes surrounding skimage2
 
+(These were identified during porting sprints/meetings.)
+
 These changes are difficult to do with deprecations.
 
 ### Whole library
