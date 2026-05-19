@@ -1,3 +1,5 @@
+[Current porting roadmap](https://github.com/scikit-image/scikit-image/wiki/skimage2-porting-roadmap)
+
 Other lists and resources that touch and inform this document:
 
 - [Meta-issue: pending API changes for 1.0 #5439](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796) ([comment](https://github.com/scikit-image/scikit-image/issues/5439#issuecomment-1046269796) pulled into this doc on 2023-02-10)
