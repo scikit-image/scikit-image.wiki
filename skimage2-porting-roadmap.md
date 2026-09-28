@@ -256,10 +256,10 @@ When porting a function from `skimage` to `skimage2`, review the following items
 
 ### Value range and dtype
 - [ ] **Remove automatic scaling**: The function must work without rescaling input, or offer an explicit `prescale` parameter (e.g., `prescale="legacy"` or `prescale="minmax"`)
-- [ ] **Don't default to float64**: Cast small integer types (uint8, int8, uint16, int16) to float32 instead of float64
+- [ ] **Use `_supported_float_type` for conversion to float**: In skimage2 this will yield float32 for (uint8, int8, uint16, int16) instead of float64
 - [ ] **Reconsider `clip=True`**: Default should be `clip=False` for floating-point results; `clip=True` should only remain where it clips to the input image's range
 - [ ] **Make `data_range` explicit**: Where applicable (e.g., `structural_similarity`), require `data_range` rather than inferring it from dtype
-- [ ] **Expose `rescale_legacy` / `rescale_minmax`**: If the algorithm needs value-range knowledge, use `skimage2.util.rescale_legacy` or `rescale_minmax`
+- [ ] **Use `rescale_legacy` / `rescale_minmax`**: If the algorithm needs value-range knowledge, use `skimage2.util.rescale_legacy` or `rescale_minmax`
 
 ### Coordinates
 - [ ] **Use ij (array) coordinate order**: Change from xy (column, row) to ij (row, column) order in all coordinate pairs, center arguments, and angle definitions
