@@ -249,6 +249,11 @@ These items are explicitly tagged "Wait for skimage2" and should be reviewed to 
 
 When porting a function from `skimage` to `skimage2`, review the following items:
 
+### Big picture
+
+- [ ] Reconsider API changes that can be addressed with conventional deprecation mechanisms later on. 
+- [ ] Look for related discussions, issues and pull requests. Check if things should be merged into the current work item or if they have an impact on it. Close (or comment on) related items if the current item makes them obsolete.
+
 ### Value range and dtype
 - [ ] **Remove automatic scaling**: The function must work without rescaling input, or offer an explicit `prescale` parameter (e.g., `prescale="legacy"` or `prescale="minmax"`)
 - [ ] **Don't default to float64**: Cast small integer types (uint8, int8, uint16, int16) to float32 instead of float64
